@@ -1,0 +1,3330 @@
+[
+  {
+    "pattern": "^Browser tools run on (.+?), the SSH host this window is connected to, and Chrome there isn't accepting remote debugging\\. Complete these steps on (.+?), not on this computer:$",
+    "replace": "浏览器工具运行在此窗口连接的 SSH 主机 $1 上，但该主机上的 Chrome 未启用远程调试。请在 $2（而非本机）上完成以下步骤："
+  },
+  {
+    "pattern": "^Agents created by this (.+?) run in a dedicated (.+?) with its own permissions\\. You can change the permissions in the (.+?) settings page\\.$",
+    "replace": "由此 $1 创建的 Agent 将在拥有独立权限的专属 $2 中运行。您可以在 $3 设置页面中更改权限。"
+  },
+  {
+    "pattern": "^You have (\\d+) conversations? in progress\\. Updating will interrupt them, and they will automatically resume once the update completes\\.$",
+    "replace": "您当前有 $1 个对话正在进行。更新将暂时中断这些对话，并在更新完成后自动恢复。"
+  },
+  {
+    "pattern": "^You need ([^ ]+) AI Credits to send messages\\. To continue using (.+?) now, purchase more AI Credits\\.$",
+    "replace": "发送消息需要 $1 AI 额度。如需立即继续使用 $2，请购买更多 AI 额度。"
+  },
+  {
+    "pattern": "^Your quota for (.+?) will reset on (.+?)\\. Switch to another available model to continue\\.$",
+    "replace": "您的 $1 配额将于 $2 重置。请切换到其他可用模型以继续。"
+  },
+  {
+    "pattern": "^Your quota for (.+) has been reached\\. Switch to another available model to continue\\.$",
+    "replace": "您的 $1 配额已用尽。请切换到其他可用模型以继续。"
+  },
+  {
+    "pattern": "^ Your plan's baseline quota will refresh on (.+)\\.$",
+    "replace": " 您套餐的基础配额将于 $1 刷新。"
+  },
+  {
+    "pattern": "^Your plan's baseline quota will refresh on (.+)\\.$",
+    "replace": "您套餐的基础配额将于 $1 刷新。"
+  },
+  {
+    "pattern": "^ On top of those defaults, (.+) requests the access below\\.$",
+    "replace": " 在上述默认权限的基础上，$1 还请求以下访问权限。"
+  },
+  {
+    "pattern": "^On top of those defaults, (.+) requests the access below\\.$",
+    "replace": "在上述默认权限的基础上，$1 还请求以下访问权限。"
+  },
+  {
+    "pattern": "^No server is listening on port (\\d+) inside the remote workspace\\. Start it, or ask the agent to, then retry\\.$",
+    "replace": "远程工作区中没有服务在端口 $1 上监听。请手动启动或让 Agent 启动后重试。"
+  },
+  {
+    "pattern": "^Resume the conversation to start its workspace again, then start the server on port (\\d+) and retry\\.$",
+    "replace": "请恢复对话以重新启动其工作区，然后在端口 $1 上启动服务并重试。"
+  },
+  {
+    "pattern": "^The selected (.+?) can't be found\\. Pick another (.+?) from the (.+?) selector to send\\.$",
+    "replace": "找不到所选的 $1。请从 $3 选择器中另选一个 $2 后再发送。"
+  },
+  {
+    "pattern": "^This (.+?)'s source is in (.+?), which can have looser review standards than standard Google code\\. Review its contents before installing\\.$",
+    "replace": "此 $1 的源码位于 $2，其审核标准可能低于标准 Google 代码。安装前请先检查其内容。"
+  },
+  {
+    "pattern": "^These plugins in (.+) may have looser code review\\. Review their contents before adding the bundle\\.$",
+    "replace": "$1 中的这些插件可能代码审核标准较为宽松。添加插件包前请先检查其内容。"
+  },
+  {
+    "pattern": "^This plugin in (.+) may have looser code review\\. Review its contents before adding the bundle\\.$",
+    "replace": "$1 中的此插件可能代码审核标准较为宽松。添加插件包前请先检查其内容。"
+  },
+  {
+    "pattern": "^(.+) may have looser code review\\. Review (.+) contents before adding the bundle\\.$",
+    "replace": "$1 的代码审核标准可能较为宽松。添加插件包前请先检查其内容。"
+  },
+  {
+    "pattern": "^(.+), all already installed\\. Adding the bundle installs plugins it gains later\\.$",
+    "replace": "$1，均已安装。添加该插件包后，之后新增的插件也会自动安装。"
+  },
+  {
+    "pattern": "^(.+)\\. Add bundle installs (.+); the ones you already have stay as they are\\.$",
+    "replace": "$1。添加插件包将安装 $2，已安装的插件保持不变。"
+  },
+  {
+    "pattern": "^(.+)\\. Add bundle installs all of them\\.$",
+    "replace": "$1。添加插件包将全部安装。"
+  },
+  {
+    "pattern": "^(.+)\\. Add bundle installs it\\.$",
+    "replace": "$1。添加插件包将安装它。"
+  },
+  {
+    "pattern": "^(.+)\\. Adding the bundle installs plugins it gains later\\.$",
+    "replace": "$1。添加插件包后，之后新增的插件也会自动安装。"
+  },
+  {
+    "pattern": "^(.+)\\. Disabling or removing the bundle applies only to the ones it installed\\.$",
+    "replace": "$1。禁用或移除插件包仅影响由该插件包安装的插件。"
+  },
+  {
+    "pattern": "^(.+)\\. This commit is already pushed; amending will require a force push\\.$",
+    "replace": "$1。此提交已推送，修改提交将需要强制推送。"
+  },
+  {
+    "pattern": "^All tools in this MCP server \\(([^)]+) tokens\\) exceeded the customization budget and were excluded from context\\.$",
+    "replace": "此 MCP 服务器中的所有工具（$1 个 Token）均超出了自定义配置预算，已从上下文中排除。"
+  },
+  {
+    "pattern": "^(\\d+) tools? in this MCP server \\(([^)]+) tokens\\) exceeded the customization budget and (?:was|were) excluded from context\\.$",
+    "replace": "此 MCP 服务器中的 $1 个工具（$2 个 Token）超出了自定义配置预算，已从上下文中排除。"
+  },
+  {
+    "pattern": "^(\\d+) (?:tool|rule|skill|item|customization)s? in (.+) exceeded the customization budget and (?:was|were) excluded from context\\.$",
+    "replace": "$2 中的 $1 项超出了自定义配置预算，已从上下文中排除。"
+  },
+  {
+    "pattern": "^(\\d+) rules? exceeded the rules budget and (?:was|were) demoted from full inline content to a file-path pointer\\.$",
+    "replace": "$1 条规则超出了规则预算，已从完整内联内容降级为文件路径指针。"
+  },
+  {
+    "pattern": "^Exceeded the rules token budget\\. Full rule content \\(([^)]+) tokens\\) was replaced with a lightweight file-path pointer in context\\.$",
+    "replace": "超出规则 Token 预算。完整规则内容（$1 个 Token）已在上下文中替换为轻量级文件路径指针。"
+  },
+  {
+    "pattern": "^Exceeded the customization token budget \\(([^)]+) tokens\\) and was excluded from context\\.$",
+    "replace": "超出自定义配置 Token 预算（$1 个 Token），已从上下文中排除。"
+  },
+  {
+    "pattern": "^MCP server (.+?) requires authentication: sign in to \"([^\"]+)\" in the Accounts section of plugin \"([^\"]+)\"$",
+    "replace": "MCP 服务器 $1 需要身份验证：请在插件“$3”的账号部分登录“$2”"
+  },
+  {
+    "pattern": "^MCP server (.+) requires authentication$",
+    "replace": "MCP 服务器 $1 需要进行身份验证"
+  },
+  {
+    "pattern": "^The (.+) MCP server requires configuration parameters before it can be started\\.$",
+    "replace": "$1 MCP 服务器需要先配置参数才能启动。"
+  },
+  {
+    "pattern": "^MCP server \"([^\"]+)\" does not have a remote configuration\\.$",
+    "replace": "MCP 服务器“$1”没有远程配置。"
+  },
+  {
+    "pattern": "^MCP server \"([^\"]+)\" does not have a supported configuration\\.$",
+    "replace": "MCP 服务器“$1”没有受支持的配置。"
+  },
+  {
+    "pattern": "^MCP server \"([^\"]+)\" does not have any installation commands\\.$",
+    "replace": "MCP 服务器“$1”没有任何安装命令。"
+  },
+  {
+    "pattern": "^MCP server \"([^\"]+)\" not found in the store\\.$",
+    "replace": "在商店中未找到 MCP 服务器“$1”。"
+  },
+  {
+    "pattern": "^No installation command found for MCP server \"([^\"]+)\"\\.$",
+    "replace": "未找到 MCP 服务器“$1”的安装命令。"
+  },
+  {
+    "pattern": "^Added MCP server \"([^\"]+)\", but it failed to start: (.+)$",
+    "replace": "已添加 MCP 服务器“$1”，但启动失败：$2"
+  },
+  {
+    "pattern": "^The MCP server \"([^\"]+)\"(.*) failed to start\\.$",
+    "replace": "MCP 服务器“$1”$2 启动失败。"
+  },
+  {
+    "pattern": "^Recording shortcut for (.+?)\\. Press keys to bind, Enter to save, Escape to cancel\\.$",
+    "replace": "正在为 $1 录制快捷键。按下按键以绑定，按 Enter 保存，按 Esc 取消。"
+  },
+  {
+    "pattern": "^Credentials expire in (.+?)\\. Refresh credentials to keep this automation running$",
+    "replace": "凭据将在 $1 后过期。请刷新凭据以保持此自动化任务正常运行"
+  },
+  {
+    "pattern": "^Microphone access for (.+) was denied\\. Quit and reopen the app to be asked again\\.$",
+    "replace": "$1 的麦克风权限已被拒绝。请退出并重新打开应用以重新授权。"
+  },
+  {
+    "pattern": "^Microphone access for (.+) wasn't allowed\\.$",
+    "replace": "未允许 $1 访问麦克风。"
+  },
+  {
+    "pattern": "^Microphone blocked\\. Allow in (.+)\\.$",
+    "replace": "麦克风已被阻止。请在 $1 中允许访问。"
+  },
+  {
+    "pattern": "^File exceeds the (\\d+(?:\\.\\d+)?)MB display limit \\((\\d+(?:\\.\\d+)?)MB\\), so it can't be opened or downloaded here\\.$",
+    "replace": "文件超出了 $1 MB 的显示上限（当前 $2 MB），无法在此打开或下载。"
+  },
+  {
+    "pattern": "^File exceeds 262144 bytes \\((\\d+) bytes\\)$",
+    "replace": "文件超出 262144 字节限制（当前 $1 字节）"
+  },
+  {
+    "pattern": "^Recording exceeds 15MB limit \\((\\d+(?:\\.\\d+)?)MB\\)$",
+    "replace": "录音超出 15 MB 上限（当前 $1 MB）"
+  },
+  {
+    "pattern": "^Total media size exceeds (\\d+(?:\\.\\d+)?)MB limit$",
+    "replace": "媒体总大小超出 $1 MB 上限"
+  },
+  {
+    "pattern": "^(.+) is paused in (.+); its view keeps playing here\\. Resume to let it continue\\.$",
+    "replace": "$1 已在 $2 中暂停，其视图会继续在此播放。请恢复运行以继续。"
+  },
+  {
+    "pattern": "^(.+) is no longer available\\. Runs use (.+) instead\\.$",
+    "replace": "$1 已不可用，运行时将改用 $2。"
+  },
+  {
+    "pattern": "^(.+) is no longer available\\. Runs will fail until you pick another model\\.$",
+    "replace": "$1 已不可用。在您选择其他模型之前，运行将会失败。"
+  },
+  {
+    "pattern": "^No visible messages in last (\\d+) steps\\. Activate Load older messages to continue\\.$",
+    "replace": "最近 $1 步中没有可见消息。请点击“加载更早消息”以继续。"
+  },
+  {
+    "pattern": "^No messages in last (\\d+) steps · Load more$",
+    "replace": "最近 $1 步中没有消息 · 加载更多"
+  },
+  {
+    "pattern": "^No messages in last (\\d+) steps — load older$",
+    "replace": "最近 $1 步中没有消息 — 加载更早消息"
+  },
+  {
+    "pattern": "^No messages in last (\\d+) steps, load older$",
+    "replace": "最近 $1 步中没有消息，加载更早消息"
+  },
+  {
+    "pattern": "^When toggled on, (.+) collects usage data to help Google enhance performance and features\\.$",
+    "replace": "开启后，$1 会收集使用数据，以帮助 Google 改进性能和功能。"
+  },
+  {
+    "pattern": "^Receive product updates, tips, and promotions from Google (.+) via email\\.$",
+    "replace": "通过电子邮件接收来自 Google $1 的产品更新、使用技巧和促销信息。"
+  },
+  {
+    "pattern": "^Check if there is a typo in (.+?), or open the page in your external browser\\.$",
+    "replace": "请检查 $1 是否拼写有误，或在外部浏览器中打开该页面。"
+  },
+  {
+    "pattern": "^This deletes (.+) \\(([^)]+)\\) from your machine\\. You can't undo this\\.$",
+    "replace": "这将从您的计算机中删除 $1（$2），且无法撤销。"
+  },
+  {
+    "pattern": "^The folder [“\"]([^”\"]+)[”\"] does not exist\\. Would you like to create it\\?$",
+    "replace": "文件夹“$1”不存在。是否创建该文件夹？"
+  },
+  {
+    "pattern": "^Can[’']t create this path — [“\"]([^”\"]+)[”\"] is a file, not a folder\\.$",
+    "replace": "无法创建此路径——“$1”是文件，而非文件夹。"
+  },
+  {
+    "pattern": "^Are you sure you want to delete the hook \"([^\"]+)\"\\?$",
+    "replace": "确定要删除 Hook“$1”吗？"
+  },
+  {
+    "pattern": "^Are you sure you want to delete \"([^\"]+)\"\\?$",
+    "replace": "确定要删除“$1”吗？"
+  },
+  {
+    "pattern": "^All (.+) will be revoked\\. The plugin will ask before doing this again\\.$",
+    "replace": "所有 $1 都将被撤销。插件下次执行此操作前会再次询问。"
+  },
+  {
+    "pattern": "^You're signing in on (.+?)\\. Your sign-in stays on that machine\\.$",
+    "replace": "您正在 $1 上登录。登录状态仅保留在该设备上。"
+  },
+  {
+    "pattern": "^Sign-ins to (.+) are kept in the cloud with your account\\.$",
+    "replace": "$1 的登录状态将随您的账号保存在云端。"
+  },
+  {
+    "pattern": "^This window's agents, files, and terminals are on (.+)\\.$",
+    "replace": "此窗口的 Agent、文件和终端均运行在 $1 上。"
+  },
+  {
+    "pattern": "^This (.+) overrides your global permission settings\\.$",
+    "replace": "此 $1 会覆盖您的全局权限设置。"
+  },
+  {
+    "pattern": "^Inherits your Global Permissions when working (.+)\\.$",
+    "replace": "在 $1 工作时继承您的全局权限。"
+  },
+  {
+    "pattern": "^Agent settings and permissions for conversations outside of (.+)\\.$",
+    "replace": "$1 之外对话的 Agent 设置与权限。"
+  },
+  {
+    "pattern": "^Settings for conversations outside of (.+)\\.$",
+    "replace": "$1 之外对话的设置。"
+  },
+  {
+    "pattern": "^Connect an account for (.+) so the agent can run automations\\.$",
+    "replace": "为 $1 连接账号，以便 Agent 运行自动化任务。"
+  },
+  {
+    "pattern": "^Automatically create a new (.+) workspace when the conversation starts$",
+    "replace": "对话开始时自动创建新的 $1 工作区"
+  },
+  {
+    "pattern": "^Compare responses from (\\d+) models side-by-side to find the best result\\.$",
+    "replace": "并排对比 $1 个模型的回复，选出最佳结果。"
+  },
+  {
+    "pattern": "^(\\d+) folders? in this project could not be loaded because their locations are invalid\\.$",
+    "replace": "此项目中有 $1 个文件夹的位置无效，无法加载。"
+  },
+  {
+    "pattern": "^A project's private resources must all belong to one owner \\(([^)]+)\\)\\.$",
+    "replace": "项目的私有资源必须全部归属于同一所有者（$1）。"
+  },
+  {
+    "pattern": "^A file already exists at (.+)\\.$",
+    "replace": "$1 处已存在同名文件。"
+  },
+  {
+    "pattern": "^Environment paused\\. Click to resume it and load the (.+)\\.$",
+    "replace": "环境已暂停。点击以恢复并加载 $1。"
+  },
+  {
+    "pattern": "^Runs even when your computer is off\\. (.+)$",
+    "replace": "即使您的电脑处于关机状态也能运行。$1"
+  },
+  {
+    "pattern": "^Low contrast ratio \\(([^)]+):1\\)\\. Text may be hard to read\\.$",
+    "replace": "对比度偏低（$1:1），文字可能难以阅读。"
+  },
+  {
+    "pattern": "^Honors standard VS Code shortcuts without collisions \\(e\\.g\\. ([^)]+)\\)\\.$",
+    "replace": "遵循标准 VS Code 快捷键，避免冲突（例如 $1）。"
+  },
+  {
+    "pattern": "^Uses standalone Antigravity chords \\(e\\.g\\. ([^)]+)\\)\\.?$",
+    "replace": "使用独立的 Antigravity 组合快捷键（例如 $1）。"
+  },
+  {
+    "pattern": "^There was an error determining the code changes that this undo action will make: (.+)$",
+    "replace": "确定此撤销操作将产生的代码更改时出错：$1"
+  },
+  {
+    "pattern": "^(.+?) (?:requires|uses|needs) the terminal sandbox, which isn't available on this host\\.$",
+    "replace": "$1 需要使用终端沙箱，但此主机不支持终端沙箱。"
+  },
+  {
+    "pattern": "^(.+?) needs (.+) to use your computer\\.$",
+    "replace": "$1 需要 $2 才能使用您的电脑。"
+  },
+  {
+    "pattern": "^(.+) needs you to sign in before it can be used\\.$",
+    "replace": "使用 $1 前需要先登录。"
+  },
+  {
+    "pattern": "^(.+) file uploads are not currently supported in remote mode$",
+    "replace": "远程模式暂不支持上传 $1 文件"
+  },
+  {
+    "pattern": "^(.+) could not find the requested page\\.$",
+    "replace": "$1 找不到请求的页面。"
+  },
+  {
+    "pattern": "^(.+) is currently unable to handle this request\\.$",
+    "replace": "$1 目前无法处理此请求。"
+  },
+  {
+    "pattern": "^(.+) took too long to respond\\.$",
+    "replace": "$1 响应时间过长。"
+  },
+  {
+    "pattern": "^(.+) refused to connect\\.$",
+    "replace": "$1 拒绝连接。"
+  },
+  {
+    "pattern": "^(.+)[’']s server IP address could not be found\\.$",
+    "replace": "找不到 $1 的服务器 IP 地址。"
+  },
+  {
+    "pattern": "^The preview did not respond on port (\\d+)\\.$",
+    "replace": "端口 $1 上的预览未响应。"
+  },
+  {
+    "pattern": "^Nothing is running on port (\\d+)$",
+    "replace": "端口 $1 上没有正在运行的服务"
+  },
+  {
+    "pattern": "^The browser blocked the download of (.+)$",
+    "replace": "浏览器已阻止下载 $1"
+  },
+  {
+    "pattern": "^The certificate was rejected \\(([^)]+)\\)\\.$",
+    "replace": "证书已被拒绝（$1）。"
+  },
+  {
+    "pattern": "^An embedded page at (.+?) wants to connect to (.+)$",
+    "replace": "位于 $1 的嵌入页面请求连接到 $2"
+  },
+  {
+    "pattern": "^An embedded page on this page wants to connect to (.+)$",
+    "replace": "此页面中的嵌入页面请求连接到 $1"
+  },
+  {
+    "pattern": "^An embedded page at (.+) says$",
+    "replace": "位于 $1 的嵌入页面显示"
+  },
+  {
+    "pattern": "^This page wants to connect to (.+)$",
+    "replace": "此页面请求连接到 $1"
+  },
+  {
+    "pattern": "^(.+?) wants to connect to (.+)$",
+    "replace": "$1 请求连接到 $2"
+  },
+  {
+    "pattern": "^Welcome back, (.+?)\\. Where should we pick up\\?$",
+    "replace": "欢迎回来，$1。我们从哪里继续？"
+  },
+  {
+    "pattern": "^Good to see you, (.+?)\\. What's next\\?$",
+    "replace": "很高兴见到你，$1。接下来要做什么？"
+  },
+  {
+    "pattern": "^Hey (.+?), what should we build today\\?$",
+    "replace": "你好 $1，今天我们构建点什么？"
+  },
+  {
+    "pattern": "^Welcome to (.+)!$",
+    "replace": "欢迎使用 $1！"
+  },
+  {
+    "pattern": "^Hey ([^,!?\n]+)!$",
+    "replace": "你好，$1！"
+  },
+  {
+    "pattern": "^Help us improve (.+)\\.$",
+    "replace": "帮助我们改进 $1。"
+  },
+  {
+    "pattern": "^Sorry, this account is ineligible to use (.+)$",
+    "replace": "抱歉，此账号无权使用 $1"
+  },
+  {
+    "pattern": "^Further action is required to use (.+)$",
+    "replace": "使用 $1 需要进一步操作"
+  },
+  {
+    "pattern": "^Relaunch (.+) to finish Screen Recording\\.$",
+    "replace": "请重新启动 $1 以完成屏幕录制授权。"
+  },
+  {
+    "pattern": "^If (.+) is a Cloudtop, open it in$",
+    "replace": "如果 $1 是 Cloudtop，请在以下工具中打开"
+  },
+  {
+    "pattern": "^Selected event types \\(([^)]+)\\) share no compatible target field$",
+    "replace": "所选事件类型（$1）没有共同兼容的目标字段"
+  },
+  {
+    "pattern": "^Manage (.+?), agent settings, and permissions\\.$",
+    "replace": "管理 $1、Agent 设置与权限。"
+  },
+  {
+    "pattern": "^Manage (.+) app settings\\.$",
+    "replace": "管理 $1 应用设置。"
+  },
+  {
+    "pattern": "^Manage (.+) and settings\\.$",
+    "replace": "管理 $1 与设置。"
+  },
+  {
+    "pattern": "^Opens the New Conversation screen for this (.+)$",
+    "replace": "为此 $1 打开新建对话界面"
+  },
+  {
+    "pattern": "^(.+)\\. Starting in local workspace\\.$",
+    "replace": "$1。正在本地工作区中启动。"
+  },
+  {
+    "pattern": "^(.+)\\. Supported types: (.+)\\.$",
+    "replace": "$1。支持的类型：$2。"
+  },
+  {
+    "pattern": "^(.+)\\. Show in (.+)$",
+    "replace": "$1。在 $2 中显示"
+  },
+  {
+    "pattern": "^(.+)\\. Switch microphone\\.$",
+    "replace": "$1。切换麦克风。"
+  },
+  {
+    "pattern": "^(.+)\\. Switch mic$",
+    "replace": "$1。切换麦克风"
+  },
+  {
+    "pattern": "^(.+)\\. View site information$",
+    "replace": "$1。查看网站信息"
+  },
+  {
+    "pattern": "^(.+?)\\. (.+) plan$",
+    "replace": "$1。$2 套餐"
+  },
+  {
+    "pattern": "^(.+?)(?:…|\\.\\.\\.) Text truncated, use headings to navigate\\.$",
+    "replace": "$1……文本已截断，请使用标题导航。"
+  },
+  {
+    "pattern": "^(.+) Actions available: Send Now, Edit, Delete\\.$",
+    "replace": "$1 可用操作：立即发送、编辑、删除。"
+  },
+  {
+    "pattern": "^(.+) On empty prompt, sends next in queue$",
+    "replace": "$1 提示词为空时，发送队列中的下一条"
+  },
+  {
+    "pattern": "^(.+) Queues after the turn$",
+    "replace": "$1 在本轮结束后加入队列"
+  },
+  {
+    "pattern": "^(.+) Sends immediately$",
+    "replace": "$1 立即发送"
+  },
+  {
+    "pattern": "^(.+) working, live preview unavailable$",
+    "replace": "$1 处理中，实时预览不可用"
+  },
+  {
+    "pattern": "^Failed to save cloud permission settings: (.+)$",
+    "replace": "保存云端权限设置失败：$1"
+  },
+  {
+    "pattern": "^Failed to save project Google3 configuration: (.+)$",
+    "replace": "保存项目 Google3 配置失败：$1"
+  },
+  {
+    "pattern": "^Failed to save project permissions: (.+)$",
+    "replace": "保存项目权限失败：$1"
+  },
+  {
+    "pattern": "^Failed to save project settings: (.+)$",
+    "replace": "保存项目设置失败：$1"
+  },
+  {
+    "pattern": "^Failed to save project: (.+)$",
+    "replace": "保存项目失败：$1"
+  },
+  {
+    "pattern": "^Failed to save configuration: (.+)$",
+    "replace": "保存配置失败：$1"
+  },
+  {
+    "pattern": "^Failed to save settings: (.+)$",
+    "replace": "保存设置失败：$1"
+  },
+  {
+    "pattern": "^Failed to save \"([^\"]+)\"$",
+    "replace": "保存“$1”失败"
+  },
+  {
+    "pattern": "^Failed to create directory (.+?): (.+)$",
+    "replace": "创建目录 $1 失败：$2"
+  },
+  {
+    "pattern": "^Failed to create project: (.+)$",
+    "replace": "创建项目失败：$1"
+  },
+  {
+    "pattern": "^Failed to create (.+?): (.+)$",
+    "replace": "创建 $1 失败：$2"
+  },
+  {
+    "pattern": "^Failed to create (.+)$",
+    "replace": "创建 $1 失败"
+  },
+  {
+    "pattern": "^Failed to delete recordings: (.+)$",
+    "replace": "删除录音失败：$1"
+  },
+  {
+    "pattern": "^Failed to delete \"([^\"]+)\"$",
+    "replace": "删除“$1”失败"
+  },
+  {
+    "pattern": "^Failed to delete (.+?): (.+)$",
+    "replace": "删除 $1 失败：$2"
+  },
+  {
+    "pattern": "^Failed to delete (.+)$",
+    "replace": "删除 $1 失败"
+  },
+  {
+    "pattern": "^Failed to load page (\\d+): (.+)$",
+    "replace": "加载第 $1 页失败：$2"
+  },
+  {
+    "pattern": "^Failed to load instances: (.+)$",
+    "replace": "加载实例失败：$1"
+  },
+  {
+    "pattern": "^Failed to load PDF: (.+)$",
+    "replace": "加载 PDF 失败：$1"
+  },
+  {
+    "pattern": "^Failed to load trajectory: (.+)$",
+    "replace": "加载执行轨迹失败：$1"
+  },
+  {
+    "pattern": "^Failed to load (.+)$",
+    "replace": "加载 $1 失败"
+  },
+  {
+    "pattern": "^Failed to update \"([^\"]+)\"$",
+    "replace": "更新“$1”失败"
+  },
+  {
+    "pattern": "^Failed to update agent: (.+)$",
+    "replace": "更新 Agent 失败：$1"
+  },
+  {
+    "pattern": "^Failed to start \"([^\"]+)\"\\.$",
+    "replace": "启动“$1”失败。"
+  },
+  {
+    "pattern": "^Failed to enable plugin (.+)$",
+    "replace": "启用插件 $1 失败"
+  },
+  {
+    "pattern": "^Failed to toggle plugin: (.+)$",
+    "replace": "切换插件状态失败：$1"
+  },
+  {
+    "pattern": "^Failed to remove plugin: (.+)$",
+    "replace": "移除插件失败：$1"
+  },
+  {
+    "pattern": "^Failed to remove agent: (.+)$",
+    "replace": "移除 Agent 失败：$1"
+  },
+  {
+    "pattern": "^Failed to archive (.+)$",
+    "replace": "归档 $1 失败"
+  },
+  {
+    "pattern": "^Failed to unarchive project: (.+)$",
+    "replace": "取消归档项目失败：$1"
+  },
+  {
+    "pattern": "^Failed to open workspace: (.+)$",
+    "replace": "打开工作区失败：$1"
+  },
+  {
+    "pattern": "^Failed to select workspace: (.+)$",
+    "replace": "选择工作区失败：$1"
+  },
+  {
+    "pattern": "^Failed to resolve folder: (.+) \\(([^)]+)\\)$",
+    "replace": "解析文件夹失败：$1（$2）"
+  },
+  {
+    "pattern": "^Failed to parse resource URI: (.+)$",
+    "replace": "解析资源 URI 失败：$1"
+  },
+  {
+    "pattern": "^Failed to compress image to fit within (\\d+(?:\\.\\d+)?)MB$",
+    "replace": "无法将图片压缩至 $1 MB 以内"
+  },
+  {
+    "pattern": "^Failed to establish WebSocket connection to (.+)$",
+    "replace": "建立到 $1 的 WebSocket 连接失败"
+  },
+  {
+    "pattern": "^Failed to fetch artifact: (.+)$",
+    "replace": "获取产物失败：$1"
+  },
+  {
+    "pattern": "^Failed to fetch directory contents: (.+)$",
+    "replace": "获取目录内容失败：$1"
+  },
+  {
+    "pattern": "^Failed to fetch file \\(status ([^)]+)\\)$",
+    "replace": "获取文件失败（状态码 $1）"
+  },
+  {
+    "pattern": "^Failed to fetch image \\(status ([^)]+)\\)$",
+    "replace": "获取图片失败（状态码 $1）"
+  },
+  {
+    "pattern": "^Failed to fetch PDF: (.+)$",
+    "replace": "获取 PDF 失败：$1"
+  },
+  {
+    "pattern": "^Failed to read (.+)$",
+    "replace": "读取 $1 失败"
+  },
+  {
+    "pattern": "^Failed to write MCP config: (.+)$",
+    "replace": "写入 MCP 配置失败：$1"
+  },
+  {
+    "pattern": "^Failed to write (.+)$",
+    "replace": "写入 $1 失败"
+  },
+  {
+    "pattern": "^Failed to send an error response: (.+)$",
+    "replace": "发送错误响应失败：$1"
+  },
+  {
+    "pattern": "^Failed to send response: (.+)$",
+    "replace": "发送回复失败：$1"
+  },
+  {
+    "pattern": "^Failed to send cancellation: (.+)$",
+    "replace": "发送取消请求失败：$1"
+  },
+  {
+    "pattern": "^Failed to send interaction: (.+)$",
+    "replace": "发送交互失败：$1"
+  },
+  {
+    "pattern": "^Failed to submit feedback to Listnr: (.+)$",
+    "replace": "提交反馈失败：$1"
+  },
+  {
+    "pattern": "^Failed to archive conversation$",
+    "replace": "归档对话失败"
+  },
+  {
+    "pattern": "^Failed to unarchive conversation$",
+    "replace": "取消归档对话失败"
+  },
+  {
+    "pattern": "^Failed to delete conversation$",
+    "replace": "删除对话失败"
+  },
+  {
+    "pattern": "^Failed to rename conversation$",
+    "replace": "重命名对话失败"
+  },
+  {
+    "pattern": "^Failed to pin conversation$",
+    "replace": "置顶对话失败"
+  },
+  {
+    "pattern": "^Failed to unpin conversation$",
+    "replace": "取消置顶对话失败"
+  },
+  {
+    "pattern": "^Failed to fork conversation$",
+    "replace": "派生对话失败"
+  },
+  {
+    "pattern": "^Failed to move conversation$",
+    "replace": "移动对话失败"
+  },
+  {
+    "pattern": "^Failed to (.+) conversation$",
+    "replace": "无法 $1 对话"
+  },
+  {
+    "pattern": "^Failed: (.+)$",
+    "replace": "失败：$1"
+  },
+  {
+    "pattern": "^Couldn't connect to (.+?)\\. (.+)$",
+    "replace": "无法连接到 $1。$2"
+  },
+  {
+    "pattern": "^Couldn't connect to (.+)$",
+    "replace": "无法连接到 $1"
+  },
+  {
+    "pattern": "^Couldn't disconnect (.+?): (.+)$",
+    "replace": "无法断开 $1：$2"
+  },
+  {
+    "pattern": "^Couldn't load apps: (.+)$",
+    "replace": "无法加载应用：$1"
+  },
+  {
+    "pattern": "^Couldn't remove (.+) from Recent$",
+    "replace": "无法从最近项目中移除 $1"
+  },
+  {
+    "pattern": "^Couldn't save base branch: (.+)$",
+    "replace": "无法保存基准分支：$1"
+  },
+  {
+    "pattern": "^Couldn't switch to (.+?): (.+)$",
+    "replace": "无法切换到 $1：$2"
+  },
+  {
+    "pattern": "^Couldn't archive conversation$",
+    "replace": "无法归档对话"
+  },
+  {
+    "pattern": "^Couldn't unarchive conversation$",
+    "replace": "无法取消归档对话"
+  },
+  {
+    "pattern": "^Couldn't delete conversation$",
+    "replace": "无法删除对话"
+  },
+  {
+    "pattern": "^Couldn't rename conversation$",
+    "replace": "无法重命名对话"
+  },
+  {
+    "pattern": "^Couldn't pin conversation$",
+    "replace": "无法置顶对话"
+  },
+  {
+    "pattern": "^Couldn't unpin conversation$",
+    "replace": "无法取消置顶对话"
+  },
+  {
+    "pattern": "^Couldn't fork conversation$",
+    "replace": "无法派生对话"
+  },
+  {
+    "pattern": "^Couldn't move conversation$",
+    "replace": "无法移动对话"
+  },
+  {
+    "pattern": "^Couldn't (.+) conversation$",
+    "replace": "无法 $1 对话"
+  },
+  {
+    "pattern": "^Could not apply the selected permissions: (.+)$",
+    "replace": "无法应用所选权限：$1"
+  },
+  {
+    "pattern": "^Could not attach folder \"([^\"]+)\": (.+)$",
+    "replace": "无法附加文件夹“$1”：$2"
+  },
+  {
+    "pattern": "^Could not attach image: (.+)$",
+    "replace": "无法附加图片：$1"
+  },
+  {
+    "pattern": "^Could not open folder: (.+)$",
+    "replace": "无法打开文件夹：$1"
+  },
+  {
+    "pattern": "^Could not read (.+)\\.$",
+    "replace": "无法读取 $1。"
+  },
+  {
+    "pattern": "^Could not find (.+)$",
+    "replace": "找不到 $1"
+  },
+  {
+    "pattern": "^Cannot add folder with unparseable URI: (.+)$",
+    "replace": "无法添加 URI 无法解析的文件夹：$1"
+  },
+  {
+    "pattern": "^Cannot resolve artifact URI: (.+)$",
+    "replace": "无法解析产物 URI：$1"
+  },
+  {
+    "pattern": "^Unable to search @(.+)$",
+    "replace": "无法搜索 @$1"
+  },
+  {
+    "pattern": "^Error deleting MCP server: (.+)$",
+    "replace": "删除 MCP 服务器出错：$1"
+  },
+  {
+    "pattern": "^Error disconnecting MCP server: (.+)$",
+    "replace": "断开 MCP 服务器连接出错：$1"
+  },
+  {
+    "pattern": "^Error installing MCP server: (.+)$",
+    "replace": "安装 MCP 服务器出错：$1"
+  },
+  {
+    "pattern": "^Error refreshing MCP servers: (.+)$",
+    "replace": "刷新 MCP 服务器出错：$1"
+  },
+  {
+    "pattern": "^Error restarting MCP server: (.+)$",
+    "replace": "重启 MCP 服务器出错：$1"
+  },
+  {
+    "pattern": "^Error restarting (.+?): (.+)$",
+    "replace": "重启 $1 出错：$2"
+  },
+  {
+    "pattern": "^Error signing in to MCP server: (.+)$",
+    "replace": "登录 MCP 服务器出错：$1"
+  },
+  {
+    "pattern": "^Error starting sign-in: (.+)$",
+    "replace": "启动登录流程出错：$1"
+  },
+  {
+    "pattern": "^Error submitting auth code: (.+)$",
+    "replace": "提交授权码出错：$1"
+  },
+  {
+    "pattern": "^Error toggling MCP server: (.+)$",
+    "replace": "切换 MCP 服务器状态出错：$1"
+  },
+  {
+    "pattern": "^Error toggling tool: (.+)$",
+    "replace": "切换工具状态出错：$1"
+  },
+  {
+    "pattern": "^Error updating agent: (.+)$",
+    "replace": "更新 Agent 出错：$1"
+  },
+  {
+    "pattern": "^Error sending (.+) to command$",
+    "replace": "向命令发送 $1 时出错"
+  },
+  {
+    "pattern": "^Error while running: (.+)$",
+    "replace": "运行时出错：$1"
+  },
+  {
+    "pattern": "^Error while running (.+)$",
+    "replace": "运行 $1 时出错"
+  },
+  {
+    "pattern": "^Error (\\d+)$",
+    "replace": "错误 $1"
+  },
+  {
+    "pattern": "^MCP error ([^:]+): (.+)$",
+    "replace": "MCP 错误 $1：$2"
+  },
+  {
+    "pattern": "^Side question failed: (.+)$",
+    "replace": "侧边提问失败：$1"
+  },
+  {
+    "pattern": "^Sign-in failed: (.+)$",
+    "replace": "登录失败：$1"
+  },
+  {
+    "pattern": "^GitHub token validation failed \\(status ([^)]+)\\)\\.$",
+    "replace": "GitHub Token 验证失败（状态码 $1）。"
+  },
+  {
+    "pattern": "^Image fetch failed \\(status ([^)]+)\\)$",
+    "replace": "获取图片失败（状态码 $1）"
+  },
+  {
+    "pattern": "^OAuth sign-in URL is not available for provider: (.+)$",
+    "replace": "提供商 $1 的 OAuth 登录 URL 不可用"
+  },
+  {
+    "pattern": "^Unsupported image content type: (.+)$",
+    "replace": "不支持的图片内容类型：$1"
+  },
+  {
+    "pattern": "^Bad response from host: (.+)$",
+    "replace": "主机返回错误响应：$1"
+  },
+  {
+    "pattern": "^Host stopped responding after (\\d+)ms$",
+    "replace": "主机在 $1 毫秒后停止响应"
+  },
+  {
+    "pattern": "^Navigation timeout of (\\d+)ms exceeded$",
+    "replace": "页面导航超时（已超过 $1 毫秒）"
+  },
+  {
+    "pattern": "^Timeout of (\\d+) ms exceeded$",
+    "replace": "已超时（超过 $1 毫秒）"
+  },
+  {
+    "pattern": "^Timed out \\((\\d+)ms\\)$",
+    "replace": "已超时（$1 毫秒）"
+  },
+  {
+    "pattern": "^WebSocket connection closed unexpectedly \\(([^)]+)\\)$",
+    "replace": "WebSocket 连接意外关闭（$1）"
+  },
+  {
+    "pattern": "^WebSocket connection to (.+) closed before opening$",
+    "replace": "到 $1 的 WebSocket 连接在建立前已关闭"
+  },
+  {
+    "pattern": "^Terminal process (.+?) exited with non-zero code (-?\\d+)$",
+    "replace": "终端进程 $1 以非零退出码 $2 退出"
+  },
+  {
+    "pattern": "^Exited with code (-?\\d+)\\.$",
+    "replace": "已退出，退出码 $1。"
+  },
+  {
+    "pattern": "^Resource not found: (.+)$",
+    "replace": "未找到资源：$1"
+  },
+  {
+    "pattern": "^Trajectory not found \\(([^)]+)\\)\\.$",
+    "replace": "未找到执行轨迹（$1）。"
+  },
+  {
+    "pattern": "^Server \"([^\"]+)\" not found in config$",
+    "replace": "在配置中未找到服务器“$1”"
+  },
+  {
+    "pattern": "^Branch (.+) no longer exists$",
+    "replace": "分支 $1 已不存在"
+  },
+  {
+    "pattern": "^Install folder \"([^\"]+)\" is already in use$",
+    "replace": "安装文件夹“$1”已被占用"
+  },
+  {
+    "pattern": "^Project (.+?) has (\\d+) unparseable resource URI\\(s\\): (.+)$",
+    "replace": "项目 $1 包含 $2 个无法解析的资源 URI：$3"
+  },
+  {
+    "pattern": "^Page (\\d+) failed to load$",
+    "replace": "第 $1 页加载失败"
+  },
+  {
+    "pattern": "^Render error on page (\\d+):$",
+    "replace": "第 $1 页渲染出错："
+  },
+  {
+    "pattern": "^\"([^\"]+)\" not found on page (\\d+)$",
+    "replace": "在第 $2 页未找到“$1”"
+  },
+  {
+    "pattern": "^No apps found for \"([^\"]+)\"\\.$",
+    "replace": "未找到与“$1”相关的应用。"
+  },
+  {
+    "pattern": "^No plugins found for \"([^\"]+)\"\\.$",
+    "replace": "未找到与“$1”相关的插件。"
+  },
+  {
+    "pattern": "^No MCP servers found for \"([^\"]+)\"$",
+    "replace": "未找到与“$1”匹配的 MCP 服务器"
+  },
+  {
+    "pattern": "^No matching languages for \"([^\"]+)\"$",
+    "replace": "没有与“$1”匹配的语言"
+  },
+  {
+    "pattern": "^No connectors match [“\"]([^”\"]+)[”\"]$",
+    "replace": "没有与“$1”匹配的连接器"
+  },
+  {
+    "pattern": "^No audio from (.+)$",
+    "replace": "未检测到来自 $1 的音频"
+  },
+  {
+    "pattern": "^No remote (.+)$",
+    "replace": "无远程 $1"
+  },
+  {
+    "pattern": "^No (.+) found for$",
+    "replace": "未找到匹配的 $1"
+  },
+  {
+    "pattern": "^No (.+) found$",
+    "replace": "未找到 $1"
+  },
+  {
+    "pattern": "^Blocked navigation to \"([^\"]+)\"$",
+    "replace": "已阻止导航至“$1”"
+  },
+  {
+    "pattern": "^Blocked origin \"([^\"]+)\"$",
+    "replace": "已阻止来源“$1”"
+  },
+  {
+    "pattern": "^Blocked URL \"([^\"]+)\"$",
+    "replace": "已阻止 URL“$1”"
+  },
+  {
+    "pattern": "^Blocked: (.+)$",
+    "replace": "已阻止：$1"
+  },
+  {
+    "pattern": "^Conflicts with \"([^\"]+)\" \\(press Enter to replace\\)$",
+    "replace": "与“$1”冲突（按 Enter 替换）"
+  },
+  {
+    "pattern": "^Conflicts with \"([^\"]+)\" \\(([^)]+)\\)$",
+    "replace": "与“$1”（$2）冲突"
+  },
+  {
+    "pattern": "^Conflicts with \"([^\"]+)\"$",
+    "replace": "与“$1”冲突"
+  },
+  {
+    "pattern": "^Conflicts with your configured Ask permission: (.+)$",
+    "replace": "与您配置的询问权限冲突：$1"
+  },
+  {
+    "pattern": "^Conflict: also assigned to (.+)$",
+    "replace": "冲突：也已分配给 $1"
+  },
+  {
+    "pattern": "^(.+) could not be stopped: (.+)$",
+    "replace": "无法停止 $1：$2"
+  },
+  {
+    "pattern": "^(.+) must have a value$",
+    "replace": "$1 不能为空"
+  },
+  {
+    "pattern": "^Input must match (.+)$",
+    "replace": "输入必须匹配 $1"
+  },
+  {
+    "pattern": "^Please fill in all required fields: (.+)$",
+    "replace": "请填写所有必填字段：$1"
+  },
+  {
+    "pattern": "^Maximum length is (\\d+)$",
+    "replace": "最大长度为 $1"
+  },
+  {
+    "pattern": "^Minimum length is (\\d+)$",
+    "replace": "最小长度为 $1"
+  },
+  {
+    "pattern": "^Maximum value is (.+)$",
+    "replace": "最大值为 $1"
+  },
+  {
+    "pattern": "^Minimum value is (.+)$",
+    "replace": "最小值为 $1"
+  },
+  {
+    "pattern": "^Select at least (\\d+) items?$",
+    "replace": "请至少选择 $1 项"
+  },
+  {
+    "pattern": "^Select at most (\\d+) items?$",
+    "replace": "最多只能选择 $1 项"
+  },
+  {
+    "pattern": "^Model unavailable, retrying in (\\d+(?:\\.\\d+)?)s(.*)$",
+    "replace": "模型不可用，$1 秒后重试$2"
+  },
+  {
+    "pattern": "^Model unavailable, retrying(.*)$",
+    "replace": "模型不可用，正在重试$1"
+  },
+  {
+    "pattern": "^Retrying transcription \\(attempt (\\d+)\\)(?:…|\\.\\.\\.)$",
+    "replace": "正在重试转写（第 $1 次尝试）……"
+  },
+  {
+    "pattern": "^ \\(attempt (\\d+)/(\\d+)\\)$",
+    "replace": "（第 $1/$2 次尝试）"
+  },
+  {
+    "pattern": "^\\(attempt (\\d+)/(\\d+)\\)$",
+    "replace": "（第 $1/$2 次尝试）"
+  },
+  {
+    "pattern": "^Thought for (\\d+(?:\\.\\d+)?)s$",
+    "replace": "已思考 $1 秒"
+  },
+  {
+    "pattern": "^Thought for (.+)$",
+    "replace": "已思考 $1"
+  },
+  {
+    "pattern": "^Thinking \\((\\d+(?:\\.\\d+)?)s\\)(?:…|\\.\\.\\.)$",
+    "replace": "思考中（$1 秒）……"
+  },
+  {
+    "pattern": "^Thinking for (\\d+(?:\\.\\d+)?)s$",
+    "replace": "思考中（$1 秒）"
+  },
+  {
+    "pattern": "^Still thinking, (\\d+(?:\\.\\d+)?) seconds?$",
+    "replace": "仍在思考中，已用时 $1 秒"
+  },
+  {
+    "pattern": "^Worked for (.+)$",
+    "replace": "已耗时 $1"
+  },
+  {
+    "pattern": "^Working · (\\d+(?:\\.\\d+)?)s$",
+    "replace": "处理中 · $1 秒"
+  },
+  {
+    "pattern": "^Running for (.+)$",
+    "replace": "已运行 $1"
+  },
+  {
+    "pattern": "^Using browser · (.+) \\((\\d+(?:\\.\\d+)?)s\\)$",
+    "replace": "正在使用浏览器 · $1（$2 秒）"
+  },
+  {
+    "pattern": "^Using browser \\((\\d+(?:\\.\\d+)?)s\\)$",
+    "replace": "正在使用浏览器（$1 秒）"
+  },
+  {
+    "pattern": "^Using browser · (.+)$",
+    "replace": "正在使用浏览器 · $1"
+  },
+  {
+    "pattern": "^(\\d+)d (\\d+)h (\\d+)m left$",
+    "replace": "剩余 $1 天 $2 小时 $3 分钟"
+  },
+  {
+    "pattern": "^(\\d+)d (\\d+)h left$",
+    "replace": "剩余 $1 天 $2 小时"
+  },
+  {
+    "pattern": "^(\\d+)h (\\d+)m left$",
+    "replace": "剩余 $1 小时 $2 分钟"
+  },
+  {
+    "pattern": "^(\\d+)d left$",
+    "replace": "剩余 $1 天"
+  },
+  {
+    "pattern": "^(\\d+)h left$",
+    "replace": "剩余 $1 小时"
+  },
+  {
+    "pattern": "^(\\d+)m left$",
+    "replace": "剩余 $1 分钟"
+  },
+  {
+    "pattern": "^(\\d+)s left$",
+    "replace": "剩余 $1 秒"
+  },
+  {
+    "pattern": "^[Jj]ust now$",
+    "replace": "刚刚"
+  },
+  {
+    "pattern": "^a few seconds ago$",
+    "replace": "几秒前"
+  },
+  {
+    "pattern": "^a minute ago$",
+    "replace": "1 分钟前"
+  },
+  {
+    "pattern": "^an hour ago$",
+    "replace": "1 小时前"
+  },
+  {
+    "pattern": "^a day ago$",
+    "replace": "1 天前"
+  },
+  {
+    "pattern": "^a week ago$",
+    "replace": "1 周前"
+  },
+  {
+    "pattern": "^a month ago$",
+    "replace": "1 个月前"
+  },
+  {
+    "pattern": "^a year ago$",
+    "replace": "1 年前"
+  },
+  {
+    "pattern": "^(\\d+) (?:seconds?|secs?) ago$",
+    "replace": "$1 秒前"
+  },
+  {
+    "pattern": "^(\\d+)s ago$",
+    "replace": "$1 秒前"
+  },
+  {
+    "pattern": "^(\\d+) (?:minutes?|mins?) ago$",
+    "replace": "$1 分钟前"
+  },
+  {
+    "pattern": "^(\\d+)m ago$",
+    "replace": "$1 分钟前"
+  },
+  {
+    "pattern": "^(\\d+) (?:hours?|hrs?) ago$",
+    "replace": "$1 小时前"
+  },
+  {
+    "pattern": "^(\\d+)h ago$",
+    "replace": "$1 小时前"
+  },
+  {
+    "pattern": "^(\\d+) days? ago$",
+    "replace": "$1 天前"
+  },
+  {
+    "pattern": "^(\\d+)d ago$",
+    "replace": "$1 天前"
+  },
+  {
+    "pattern": "^(\\d+) weeks? ago$",
+    "replace": "$1 周前"
+  },
+  {
+    "pattern": "^(\\d+)w ago$",
+    "replace": "$1 周前"
+  },
+  {
+    "pattern": "^(\\d+) months? ago$",
+    "replace": "$1 个月前"
+  },
+  {
+    "pattern": "^(\\d+)mo ago$",
+    "replace": "$1 个月前"
+  },
+  {
+    "pattern": "^(\\d+) years? ago$",
+    "replace": "$1 年前"
+  },
+  {
+    "pattern": "^(\\d+)y ago$",
+    "replace": "$1 年前"
+  },
+  {
+    "pattern": "^in (\\d+) seconds?$",
+    "replace": "$1 秒后"
+  },
+  {
+    "pattern": "^in (\\d+) minutes?$",
+    "replace": "$1 分钟后"
+  },
+  {
+    "pattern": "^in (\\d+) hours?$",
+    "replace": "$1 小时后"
+  },
+  {
+    "pattern": "^in (\\d+) days?$",
+    "replace": "$1 天后"
+  },
+  {
+    "pattern": "^Today at (\\d{1,2}:\\d{2}) AM$",
+    "replace": "今天 上午 $1"
+  },
+  {
+    "pattern": "^Today at (\\d{1,2}:\\d{2}) PM$",
+    "replace": "今天 下午 $1"
+  },
+  {
+    "pattern": "^Today at (.+)$",
+    "replace": "今天 $1"
+  },
+  {
+    "pattern": "^Today (\\d{1,2}:\\d{2}) AM$",
+    "replace": "今天 上午 $1"
+  },
+  {
+    "pattern": "^Today (\\d{1,2}:\\d{2}) PM$",
+    "replace": "今天 下午 $1"
+  },
+  {
+    "pattern": "^Today (.+)$",
+    "replace": "今天 $1"
+  },
+  {
+    "pattern": "^Yesterday at (\\d{1,2}:\\d{2}) AM$",
+    "replace": "昨天 上午 $1"
+  },
+  {
+    "pattern": "^Yesterday at (\\d{1,2}:\\d{2}) PM$",
+    "replace": "昨天 下午 $1"
+  },
+  {
+    "pattern": "^Yesterday at (.+)$",
+    "replace": "昨天 $1"
+  },
+  {
+    "pattern": "^Yesterday (\\d{1,2}:\\d{2}) AM$",
+    "replace": "昨天 上午 $1"
+  },
+  {
+    "pattern": "^Yesterday (\\d{1,2}:\\d{2}) PM$",
+    "replace": "昨天 下午 $1"
+  },
+  {
+    "pattern": "^Yesterday (.+)$",
+    "replace": "昨天 $1"
+  },
+  {
+    "pattern": "^Tomorrow at (\\d{1,2}:\\d{2}) AM$",
+    "replace": "明天 上午 $1"
+  },
+  {
+    "pattern": "^Tomorrow at (\\d{1,2}:\\d{2}) PM$",
+    "replace": "明天 下午 $1"
+  },
+  {
+    "pattern": "^Tomorrow at (.+)$",
+    "replace": "明天 $1"
+  },
+  {
+    "pattern": "^Tomorrow (\\d{1,2}:\\d{2}) AM$",
+    "replace": "明天 上午 $1"
+  },
+  {
+    "pattern": "^Tomorrow (\\d{1,2}:\\d{2}) PM$",
+    "replace": "明天 下午 $1"
+  },
+  {
+    "pattern": "^Tomorrow (.+)$",
+    "replace": "明天 $1"
+  },
+  {
+    "pattern": "^(\\d{1,2}:\\d{2}) AM$",
+    "replace": "上午 $1"
+  },
+  {
+    "pattern": "^(\\d{1,2}:\\d{2}) PM$",
+    "replace": "下午 $1"
+  },
+  {
+    "pattern": "^Daily at (.+)$",
+    "replace": "每天 $1"
+  },
+  {
+    "pattern": "^Monthly on the (.+?) at (.+)$",
+    "replace": "每月 $1 $2"
+  },
+  {
+    "pattern": "^Every hour, (.+?) to (.+)$",
+    "replace": "每小时，$1 至 $2"
+  },
+  {
+    "pattern": "^Every (\\d+) hours(.*)$",
+    "replace": "每 $1 小时$2"
+  },
+  {
+    "pattern": "^Every (\\d+) minutes(.*)$",
+    "replace": "每 $1 分钟$2"
+  },
+  {
+    "pattern": "^Next run (.+?) around (.+)$",
+    "replace": "下次运行：$1 约 $2"
+  },
+  {
+    "pattern": "^Resets in (.+)$",
+    "replace": "$1 后重置"
+  },
+  {
+    "pattern": "^Showing (\\d+)[–-](\\d+) of (\\d+)$",
+    "replace": "显示第 $1–$2 项，共 $3 项"
+  },
+  {
+    "pattern": "^Showing (\\d+) of (\\d+)$",
+    "replace": "显示 $1 / $2 项"
+  },
+  {
+    "pattern": "^Showing first (\\d+) references?$",
+    "replace": "显示前 $1 个引用"
+  },
+  {
+    "pattern": "^Showing latest (\\d+) browser steps?$",
+    "replace": "显示最近 $1 个浏览器步骤"
+  },
+  {
+    "pattern": "^Showing (.+) again$",
+    "replace": "已重新显示 $1"
+  },
+  {
+    "pattern": "^(.+), showing (\\d+) of (\\d+)$",
+    "replace": "$1，显示第 $2 / $3 项"
+  },
+  {
+    "pattern": "^(.+), voice (\\d+) of (\\d+)$",
+    "replace": "$1，语音 $2 / $3"
+  },
+  {
+    "pattern": "^Downloads, (\\d+(?:\\.\\d+)?)% complete$",
+    "replace": "下载中，已完成 $1%"
+  },
+  {
+    "pattern": "^Plan, (\\d+) of (\\d+) steps? done$",
+    "replace": "计划，已完成 $1 / $2 步"
+  },
+  {
+    "pattern": "^Matches (\\d+) of (\\d+) event types?$",
+    "replace": "匹配 $1 / $2 种事件类型"
+  },
+  {
+    "pattern": "^Step (\\d+) of (\\d+)$",
+    "replace": "第 $1 / $2 步"
+  },
+  {
+    "pattern": "^Turn (\\d+) of (\\d+)$",
+    "replace": "第 $1 / $2 轮"
+  },
+  {
+    "pattern": "^Question (\\d+) of (\\d+)$",
+    "replace": "第 $1 / $2 个问题"
+  },
+  {
+    "pattern": "^Page (\\d+) of (\\d+)$",
+    "replace": "第 $1 / $2 页"
+  },
+  {
+    "pattern": "^Go to turn (\\d+) of (\\d+)$",
+    "replace": "跳转到第 $1 / $2 轮"
+  },
+  {
+    "pattern": "^Go to page (\\d+)$",
+    "replace": "跳转到第 $1 页"
+  },
+  {
+    "pattern": "^Go to slide (\\d+)$",
+    "replace": "跳转到第 $1 张幻灯片"
+  },
+  {
+    "pattern": "^Open image (\\d+) of (\\d+)$",
+    "replace": "打开第 $1 / $2 张图片"
+  },
+  {
+    "pattern": "^(\\d+) of (\\d+) selected$",
+    "replace": "已选择 $1 / $2 项"
+  },
+  {
+    "pattern": "^(\\d+) selected$",
+    "replace": "已选择 $1 项"
+  },
+  {
+    "pattern": "^(\\d+) / (\\d+) rows?$",
+    "replace": "$1 / $2 行"
+  },
+  {
+    "pattern": "^(\\d+)/(\\d+) steps?$",
+    "replace": "$1/$2 步"
+  },
+  {
+    "pattern": "^\\((\\d+) steps?\\)$",
+    "replace": "（$1 步）"
+  },
+  {
+    "pattern": "^(\\d+) Help · (\\d+) Side Questions?$",
+    "replace": "$1 条帮助 · $2 个侧边提问"
+  },
+  {
+    "pattern": "^(\\d+) lines? added, (\\d+) lines? removed$",
+    "replace": "新增 $1 行，删除 $2 行"
+  },
+  {
+    "pattern": "^(\\d+) files? changed$",
+    "replace": "$1 个文件已更改"
+  },
+  {
+    "pattern": "^(\\d+) lines? changed$",
+    "replace": "$1 行已更改"
+  },
+  {
+    "pattern": "^(\\d+) Files? With Changes$",
+    "replace": "$1 个已更改文件"
+  },
+  {
+    "pattern": "^(\\d+) comments? in (.+)$",
+    "replace": "$2 中有 $1 条评论"
+  },
+  {
+    "pattern": "^(\\d+) background tasks? running$",
+    "replace": "$1 个后台任务运行中"
+  },
+  {
+    "pattern": "^(\\d+) subagents? running$",
+    "replace": "$1 个子 Agent 运行中"
+  },
+  {
+    "pattern": "^(\\d+) agents? running$",
+    "replace": "$1 个 Agent 运行中"
+  },
+  {
+    "pattern": "^(\\d+) tasks? running$",
+    "replace": "$1 个任务运行中"
+  },
+  {
+    "pattern": "^(\\d+) automations? running$",
+    "replace": "$1 个自动化任务运行中"
+  },
+  {
+    "pattern": "^(\\d+) (?:MCP )?servers? running$",
+    "replace": "$1 个服务器运行中"
+  },
+  {
+    "pattern": "^(\\d+) terminals? running$",
+    "replace": "$1 个终端运行中"
+  },
+  {
+    "pattern": "^(\\d+) conversations? running$",
+    "replace": "$1 个对话运行中"
+  },
+  {
+    "pattern": "^(\\d+) active subagents?$",
+    "replace": "$1 个活跃子 Agent"
+  },
+  {
+    "pattern": "^(\\d+) running subagents?$",
+    "replace": "$1 个运行中的子 Agent"
+  },
+  {
+    "pattern": "^(\\d+) MCP servers? failed to start$",
+    "replace": "$1 个 MCP 服务器启动失败"
+  },
+  {
+    "pattern": "^(\\d+) customizations? failed to load$",
+    "replace": "$1 项自定义配置加载失败"
+  },
+  {
+    "pattern": "^(\\d+) tools? enabled$",
+    "replace": "已启用 $1 个工具"
+  },
+  {
+    "pattern": "^(\\d+) tools? disabled$",
+    "replace": "已禁用 $1 个工具"
+  },
+  {
+    "pattern": "^(\\d+) tools? excluded$",
+    "replace": "已排除 $1 个工具"
+  },
+  {
+    "pattern": "^(\\d+) rules? excluded$",
+    "replace": "已排除 $1 条规则"
+  },
+  {
+    "pattern": "^(\\d+) skills? excluded$",
+    "replace": "已排除 $1 个技能"
+  },
+  {
+    "pattern": "^(\\d+) customizations? excluded$",
+    "replace": "已排除 $1 项自定义配置"
+  },
+  {
+    "pattern": "^(\\d+) (?:item|tool|request|command|action|domain|site|file|rule)s? blocked$",
+    "replace": "已阻止 $1 项"
+  },
+  {
+    "pattern": "^(\\d+) active conversations?$",
+    "replace": "$1 个活跃对话"
+  },
+  {
+    "pattern": "^(\\d+) archived conversations?$",
+    "replace": "$1 个已归档对话"
+  },
+  {
+    "pattern": "^(\\d+) queued messages?$",
+    "replace": "$1 条待发送消息"
+  },
+  {
+    "pattern": "^(\\d+) background tasks?$",
+    "replace": "$1 个后台任务"
+  },
+  {
+    "pattern": "^(\\d+) browser steps?$",
+    "replace": "$1 个浏览器步骤"
+  },
+  {
+    "pattern": "^(\\d+) image attachments?$",
+    "replace": "$1 个图片附件"
+  },
+  {
+    "pattern": "^(\\d+) audio attachments?$",
+    "replace": "$1 个音频附件"
+  },
+  {
+    "pattern": "^(\\d+) video attachments?$",
+    "replace": "$1 个视频附件"
+  },
+  {
+    "pattern": "^(\\d+) attachment\\(s\\)$",
+    "replace": "$1 个附件"
+  },
+  {
+    "pattern": "^(\\d+) attachments?$",
+    "replace": "$1 个附件"
+  },
+  {
+    "pattern": "^(\\d+) hidden hosts?$",
+    "replace": "$1 台已隐藏主机"
+  },
+  {
+    "pattern": "^(\\d+) models? selected$",
+    "replace": "已选择 $1 个模型"
+  },
+  {
+    "pattern": "^(\\d+) notebook cells?$",
+    "replace": "$1 个笔记本单元格"
+  },
+  {
+    "pattern": "^(\\d+) Side Questions?$",
+    "replace": "$1 个侧边提问"
+  },
+  {
+    "pattern": "^(\\d+) MCP servers?$",
+    "replace": "$1 个 MCP 服务器"
+  },
+  {
+    "pattern": "^(\\d+) installed: (.+)$",
+    "replace": "已安装 $1 项：$2"
+  },
+  {
+    "pattern": "^(\\d+) waiting on you$",
+    "replace": "$1 项等待您处理"
+  },
+  {
+    "pattern": "^(.+) waiting on you$",
+    "replace": "$1 正在等待您处理"
+  },
+  {
+    "pattern": "^(\\d+) Help$",
+    "replace": "$1 条帮助"
+  },
+  {
+    "pattern": "^(\\d+) accounts?$",
+    "replace": "$1 个账号"
+  },
+  {
+    "pattern": "^(\\d+) [Cc]omments?$",
+    "replace": "$1 条评论"
+  },
+  {
+    "pattern": "^(\\d+) tools?$",
+    "replace": "$1 个工具"
+  },
+  {
+    "pattern": "^(\\d+) subagents?$",
+    "replace": "$1 个子 Agent"
+  },
+  {
+    "pattern": "^(\\d+) agents?$",
+    "replace": "$1 个 Agent"
+  },
+  {
+    "pattern": "^(\\d+) conversations?$",
+    "replace": "$1 个对话"
+  },
+  {
+    "pattern": "^(\\d+) messages?$",
+    "replace": "$1 条消息"
+  },
+  {
+    "pattern": "^(\\d+) plugins?$",
+    "replace": "$1 个插件"
+  },
+  {
+    "pattern": "^(\\d+) bundles?$",
+    "replace": "$1 个插件包"
+  },
+  {
+    "pattern": "^(\\d+) skills?$",
+    "replace": "$1 个技能"
+  },
+  {
+    "pattern": "^(\\d+) rules?$",
+    "replace": "$1 条规则"
+  },
+  {
+    "pattern": "^(\\d+) hooks?$",
+    "replace": "$1 个 Hook"
+  },
+  {
+    "pattern": "^(\\d+) servers?$",
+    "replace": "$1 个服务器"
+  },
+  {
+    "pattern": "^(\\d+) connectors?$",
+    "replace": "$1 个连接器"
+  },
+  {
+    "pattern": "^(\\d+) artifacts?$",
+    "replace": "$1 个产物"
+  },
+  {
+    "pattern": "^(\\d+) tasks?$",
+    "replace": "$1 个任务"
+  },
+  {
+    "pattern": "^(\\d+) automations?$",
+    "replace": "$1 个自动化任务"
+  },
+  {
+    "pattern": "^(\\d+) workspaces?$",
+    "replace": "$1 个工作区"
+  },
+  {
+    "pattern": "^(\\d+) projects?$",
+    "replace": "$1 个项目"
+  },
+  {
+    "pattern": "^(\\d+) terminals?$",
+    "replace": "$1 个终端"
+  },
+  {
+    "pattern": "^(\\d+) tabs?$",
+    "replace": "$1 个标签页"
+  },
+  {
+    "pattern": "^(\\d+) files?$",
+    "replace": "$1 个文件"
+  },
+  {
+    "pattern": "^(\\d+) folders?$",
+    "replace": "$1 个文件夹"
+  },
+  {
+    "pattern": "^(\\d+) chunks?$",
+    "replace": "$1 个分块"
+  },
+  {
+    "pattern": "^(\\d+) rows?$",
+    "replace": "$1 行"
+  },
+  {
+    "pattern": "^(\\d+) lines?$",
+    "replace": "$1 行"
+  },
+  {
+    "pattern": "^(\\d+) steps?$",
+    "replace": "$1 步"
+  },
+  {
+    "pattern": "^(\\d+) turns?$",
+    "replace": "$1 轮"
+  },
+  {
+    "pattern": "^(\\d+) questions?$",
+    "replace": "$1 个问题"
+  },
+  {
+    "pattern": "^(\\d+) settings?$",
+    "replace": "$1 项设置"
+  },
+  {
+    "pattern": "^(\\d+) match(?:es)?$",
+    "replace": "$1 个匹配项"
+  },
+  {
+    "pattern": "^(\\d+) results?$",
+    "replace": "$1 条结果"
+  },
+  {
+    "pattern": "^(\\d+) errors?$",
+    "replace": "$1 个错误"
+  },
+  {
+    "pattern": "^(\\d+) warnings?$",
+    "replace": "$1 个警告"
+  },
+  {
+    "pattern": "^(\\d+) changes?$",
+    "replace": "$1 处更改"
+  },
+  {
+    "pattern": "^(\\d+) commits?$",
+    "replace": "$1 个提交"
+  },
+  {
+    "pattern": "^(\\d+) tokens?$",
+    "replace": "$1 个 Token"
+  },
+  {
+    "pattern": "^(\\d+) items?$",
+    "replace": "$1 项"
+  },
+  {
+    "pattern": "^(\\d+(?:\\.\\d+)?) seconds?$",
+    "replace": "$1 秒"
+  },
+  {
+    "pattern": "^(\\d+) minutes?$",
+    "replace": "$1 分钟"
+  },
+  {
+    "pattern": "^(\\d+) hours?$",
+    "replace": "$1 小时"
+  },
+  {
+    "pattern": "^(\\d+) days?$",
+    "replace": "$1 天"
+  },
+  {
+    "pattern": "^(\\d+) added$",
+    "replace": "已添加 $1 项"
+  },
+  {
+    "pattern": "^(\\d+) archived$",
+    "replace": "$1 项已归档"
+  },
+  {
+    "pattern": "^(\\d+) blocked$",
+    "replace": "已阻止 $1 项"
+  },
+  {
+    "pattern": "^(\\d+) deleted$",
+    "replace": "已删除 $1 项"
+  },
+  {
+    "pattern": "^(\\d+) demoted$",
+    "replace": "已降级 $1 项"
+  },
+  {
+    "pattern": "^(\\d+) excluded$",
+    "replace": "已排除 $1 项"
+  },
+  {
+    "pattern": "^(\\d+) [Ff]ailed$",
+    "replace": "$1 项失败"
+  },
+  {
+    "pattern": "^(\\d+) installed$",
+    "replace": "已安装 $1 项"
+  },
+  {
+    "pattern": "^(\\d+) queued$",
+    "replace": "$1 条排队中"
+  },
+  {
+    "pattern": "^(\\d+) skipped$",
+    "replace": "已跳过 $1 项"
+  },
+  {
+    "pattern": "^(\\d+) unresolved$",
+    "replace": "$1 项未解决"
+  },
+  {
+    "pattern": "^(\\d+) more$",
+    "replace": "还有 $1 项"
+  },
+  {
+    "pattern": "^(\\d+(?:\\.\\d+)?(?:[KMGT]?B|%| tokens?| items?| files?)?) limit$",
+    "replace": "上限 $1"
+  },
+  {
+    "pattern": "^Open Subagent: (.+) \\(([^)]+)\\)$",
+    "replace": "打开子 Agent：$1（$2）"
+  },
+  {
+    "pattern": "^Open Subagent: (.+)$",
+    "replace": "打开子 Agent：$1"
+  },
+  {
+    "pattern": "^Open URL in system browser: (.+)$",
+    "replace": "在系统浏览器中打开 URL：$1"
+  },
+  {
+    "pattern": "^Open Google Chrome on (.+)\\.$",
+    "replace": "在 $1 上打开 Google Chrome。"
+  },
+  {
+    "pattern": "^Open (.+?), (.+?)\\. Summarizing call$",
+    "replace": "打开 $1，$2。正在总结通话"
+  },
+  {
+    "pattern": "^Open the (.+) plugin$",
+    "replace": "打开 $1 插件"
+  },
+  {
+    "pattern": "^Open (.+) skill$",
+    "replace": "打开 $1 技能"
+  },
+  {
+    "pattern": "^Open (.+) [Ss]ettings$",
+    "replace": "打开 $1 设置"
+  },
+  {
+    "pattern": "^Open (.+) link\\?$",
+    "replace": "打开 $1 链接？"
+  },
+  {
+    "pattern": "^Open conversation (.+)$",
+    "replace": "打开对话 $1"
+  },
+  {
+    "pattern": "^Open in (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "在 $1 中打开"
+  },
+  {
+    "pattern": "^Reopen (.+) [Ss]ettings$",
+    "replace": "重新打开 $1 设置"
+  },
+  {
+    "pattern": "^Opened browser: (.+)$",
+    "replace": "已打开浏览器：$1"
+  },
+  {
+    "pattern": "^View Diff for (.+)$",
+    "replace": "查看 $1 的差异"
+  },
+  {
+    "pattern": "^View (\\d+) helps? and (\\d+) side questions?$",
+    "replace": "查看 $1 条帮助和 $2 个侧边提问"
+  },
+  {
+    "pattern": "^View (\\d+) side questions?$",
+    "replace": "查看 $1 个侧边提问"
+  },
+  {
+    "pattern": "^View (\\d+) helps?$",
+    "replace": "查看 $1 条帮助"
+  },
+  {
+    "pattern": "^Viewed (.+):(\\d+)[–-](\\d+)$",
+    "replace": "已查看 $1 第 $2–$3 行"
+  },
+  {
+    "pattern": "^Show (\\d+) more subagents?$",
+    "replace": "再显示 $1 个子 Agent"
+  },
+  {
+    "pattern": "^Show (\\d+) earlier steps?$",
+    "replace": "显示更早的 $1 步"
+  },
+  {
+    "pattern": "^Show (\\d+) [Mm]ore$",
+    "replace": "再显示 $1 项"
+  },
+  {
+    "pattern": "^Show (.+) in folder$",
+    "replace": "在文件夹中显示 $1"
+  },
+  {
+    "pattern": "^Show (.+) in the list again$",
+    "replace": "在列表中重新显示 $1"
+  },
+  {
+    "pattern": "^Show (.+) breakdown(.*)$",
+    "replace": "显示 $1 详情$2"
+  },
+  {
+    "pattern": "^See all \\((\\d+)\\)$",
+    "replace": "查看全部（$1）"
+  },
+  {
+    "pattern": "^See (\\d+) more (.+)$",
+    "replace": "再查看 $1 个 $2"
+  },
+  {
+    "pattern": "^See (\\d+) more$",
+    "replace": "再查看 $1 项"
+  },
+  {
+    "pattern": "^See less in (.+)$",
+    "replace": "收起 $1 中的内容"
+  },
+  {
+    "pattern": "^See more in (.+)$",
+    "replace": "在 $1 中查看更多"
+  },
+  {
+    "pattern": "^See more (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "查看更多 $1"
+  },
+  {
+    "pattern": "^See (.+?): (.+)$",
+    "replace": "查看 $1：$2"
+  },
+  {
+    "pattern": "^Delete cookies for (.+)$",
+    "replace": "删除 $1 的 Cookie"
+  },
+  {
+    "pattern": "^Delete side question: (.+)$",
+    "replace": "删除侧边提问：$1"
+  },
+  {
+    "pattern": "^Delete: (.+)$",
+    "replace": "删除：$1"
+  },
+  {
+    "pattern": "^Delete \"([^\"]+)\"\\?$",
+    "replace": "删除“$1”？"
+  },
+  {
+    "pattern": "^Delete \"([^\"]+)\"$",
+    "replace": "删除“$1”"
+  },
+  {
+    "pattern": "^Delete (.+)\\?$",
+    "replace": "删除 $1？"
+  },
+  {
+    "pattern": "^Deleted cookies for (.+)$",
+    "replace": "已删除 $1 的 Cookie"
+  },
+  {
+    "pattern": "^Deleted \"([^\"]+)\"\\.$",
+    "replace": "已删除“$1”。"
+  },
+  {
+    "pattern": "^Deleted (.+) \\(([^)]+)\\)$",
+    "replace": "已删除 $1（$2）"
+  },
+  {
+    "pattern": "^Remove (.+) from Recent$",
+    "replace": "从最近项目中移除 $1"
+  },
+  {
+    "pattern": "^Remove (.+) from list$",
+    "replace": "从列表中移除 $1"
+  },
+  {
+    "pattern": "^Remove shortcut (.+?) for (.+)$",
+    "replace": "移除 $2 的快捷键 $1"
+  },
+  {
+    "pattern": "^Remove context from (.+)$",
+    "replace": "移除 $1 的上下文"
+  },
+  {
+    "pattern": "^Remove this conversation from its (.+)\\?$",
+    "replace": "将此对话从其 $1 中移除？"
+  },
+  {
+    "pattern": "^Remove \"([^\"]+)\"\\?$",
+    "replace": "移除“$1”？"
+  },
+  {
+    "pattern": "^Remove (.+)\\?$",
+    "replace": "移除 $1？"
+  },
+  {
+    "pattern": "^Remove from (.+)$",
+    "replace": "从 $1 中移除"
+  },
+  {
+    "pattern": "^Removed (.+) from Recent$",
+    "replace": "已从最近项目中移除 $1"
+  },
+  {
+    "pattern": "^Removed (.+)\\.$",
+    "replace": "已移除 $1。"
+  },
+  {
+    "pattern": "^Move this conversation to \"([^\"]+)\"\\?$",
+    "replace": "将此对话移动至“$1”？"
+  },
+  {
+    "pattern": "^Move to Group: (.+)$",
+    "replace": "移至分组：$1"
+  },
+  {
+    "pattern": "^Move to (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "移至 $1"
+  },
+  {
+    "pattern": "^Moved conversation (.+)$",
+    "replace": "已移动对话 $1"
+  },
+  {
+    "pattern": "^Waiting for command completion \\(up to (\\d+) seconds?\\)$",
+    "replace": "正在等待命令完成（最多 $1 秒）"
+  },
+  {
+    "pattern": "^Waiting for approval to (.+)$",
+    "replace": "等待批准：$1"
+  },
+  {
+    "pattern": "^Waiting for your input(.*)$",
+    "replace": "等待您的输入$1"
+  },
+  {
+    "pattern": "^Waiting for (\\d+) timers?$",
+    "replace": "正在等待 $1 个计时器"
+  },
+  {
+    "pattern": "^Used MCP tool: (.+?)/(.+)$",
+    "replace": "已使用 MCP 工具：$1/$2"
+  },
+  {
+    "pattern": "^Used MCP tool: (.+)$",
+    "replace": "已使用 MCP 工具：$1"
+  },
+  {
+    "pattern": "^Used tool: (.+)$",
+    "replace": "已使用工具：$1"
+  },
+  {
+    "pattern": "^Ran command: (.+?) \\(`(.+)`\\)$",
+    "replace": "已运行命令：$1（`$2`）"
+  },
+  {
+    "pattern": "^Ran command: `(.+)`$",
+    "replace": "已运行命令：`$1`"
+  },
+  {
+    "pattern": "^Ran command: (.+)$",
+    "replace": "已运行命令：$1"
+  },
+  {
+    "pattern": "^Sign in to (.+) remotely$",
+    "replace": "远程登录 $1"
+  },
+  {
+    "pattern": "^Sign in to use (.+)!$",
+    "replace": "登录以使用 $1！"
+  },
+  {
+    "pattern": "^Sign in from the (.+) panel\\.$",
+    "replace": "请在 $1 面板中登录。"
+  },
+  {
+    "pattern": "^Sign in to (.+)(?<![.?!])$",
+    "replace": "登录 $1"
+  },
+  {
+    "pattern": "^Signed in: (.+)$",
+    "replace": "已登录：$1"
+  },
+  {
+    "pattern": "^Add bundle (.+)$",
+    "replace": "添加插件包 $1"
+  },
+  {
+    "pattern": "^Add shortcut for (.+)$",
+    "replace": "为 $1 添加快捷键"
+  },
+  {
+    "pattern": "^Add \\((\\d+)\\)$",
+    "replace": "添加（$1）"
+  },
+  {
+    "pattern": "^Added (.+?) and installed (.+)\\.$",
+    "replace": "已添加 $1 并安装 $2。"
+  },
+  {
+    "pattern": "^Added (.+)\\.$",
+    "replace": "已添加 $1。"
+  },
+  {
+    "pattern": "^Adding plugins from (.+)$",
+    "replace": "正在从 $1 添加插件"
+  },
+  {
+    "pattern": "^Copy (.+) [Nn]ame$",
+    "replace": "复制 $1 名称"
+  },
+  {
+    "pattern": "^Edit (.+) [Nn]ame$",
+    "replace": "编辑 $1 名称"
+  },
+  {
+    "pattern": "^Edit side question title: (.+)$",
+    "replace": "编辑侧边提问标题：$1"
+  },
+  {
+    "pattern": "^Edit comment: (.+)$",
+    "replace": "编辑评论：$1"
+  },
+  {
+    "pattern": "^Edit: (.+)$",
+    "replace": "编辑：$1"
+  },
+  {
+    "pattern": "^Duplicate (.+) name$",
+    "replace": "$1 名称重复"
+  },
+  {
+    "pattern": "^Using default (.+) name$",
+    "replace": "正在使用默认 $1 名称"
+  },
+  {
+    "pattern": "^Enter (.+) name(?:…|\\.\\.\\.)$",
+    "replace": "输入 $1 名称……"
+  },
+  {
+    "pattern": "^Enter (.+?)(?:…|\\.\\.\\.)$",
+    "replace": "输入 $1……"
+  },
+  {
+    "pattern": "^Configure (.+), values missing$",
+    "replace": "配置 $1（缺少必填值）"
+  },
+  {
+    "pattern": "^Allow (.+?) to (.+)\\?$",
+    "replace": "允许 $1 $2 吗？"
+  },
+  {
+    "pattern": "^Allow (.+)\\?$",
+    "replace": "允许 $1 吗？"
+  },
+  {
+    "pattern": "^Save rule to always allow (.+)\\?$",
+    "replace": "保存规则以始终允许 $1？"
+  },
+  {
+    "pattern": "^Requesting permission to (.+)$",
+    "replace": "请求权限：$1"
+  },
+  {
+    "pattern": "^Review permissions for (.+)$",
+    "replace": "检查 $1 的权限"
+  },
+  {
+    "pattern": "^Review (.+) before installing$",
+    "replace": "安装前请先检查 $1"
+  },
+  {
+    "pattern": "^Stop (\\d+) selected$",
+    "replace": "停止所选的 $1 项"
+  },
+  {
+    "pattern": "^Stop (.+)\\?$",
+    "replace": "停止 $1？"
+  },
+  {
+    "pattern": "^Reset (\\d+) overrides?$",
+    "replace": "重置 $1 项覆盖设置"
+  },
+  {
+    "pattern": "^Reset (.+) to default$",
+    "replace": "将 $1 重置为默认"
+  },
+  {
+    "pattern": "^Search for \"([^\"]+)\" in the Marketplace$",
+    "replace": "在插件市场中搜索“$1”"
+  },
+  {
+    "pattern": "^Search Google for \"([^\"]+)\"$",
+    "replace": "在 Google 中搜索“$1”"
+  },
+  {
+    "pattern": "^Searched for \"([^\"]+)\"$",
+    "replace": "已搜索“$1”"
+  },
+  {
+    "pattern": "^Searched for files: (.+)$",
+    "replace": "已搜索文件：$1"
+  },
+  {
+    "pattern": "^Searched web: \"([^\"]+)\"$",
+    "replace": "已搜索网页：“$1”"
+  },
+  {
+    "pattern": "^Searching as (.+)$",
+    "replace": "正在以 $1 身份搜索"
+  },
+  {
+    "pattern": "^Send all \\((\\d+)\\)$",
+    "replace": "全部发送（$1）"
+  },
+  {
+    "pattern": "^Send Message (.+)$",
+    "replace": "发送消息 $1"
+  },
+  {
+    "pattern": "^Send now: (.+)$",
+    "replace": "立即发送：$1"
+  },
+  {
+    "pattern": "^Sending (.+) to command$",
+    "replace": "正在向命令发送 $1"
+  },
+  {
+    "pattern": "^Sent (.+) to command$",
+    "replace": "已向命令发送 $1"
+  },
+  {
+    "pattern": "^Sent response: (.+)$",
+    "replace": "已发送回复：$1"
+  },
+  {
+    "pattern": "^Suggested sending (.+) to command$",
+    "replace": "建议向命令发送 $1"
+  },
+  {
+    "pattern": "^Rejected sending (.+) to command$",
+    "replace": "已拒绝向命令发送 $1"
+  },
+  {
+    "pattern": "^Publish (.+) to origin$",
+    "replace": "将 $1 发布到 origin"
+  },
+  {
+    "pattern": "^Published (.+) to origin\\.$",
+    "replace": "已将 $1 发布到 origin。"
+  },
+  {
+    "pattern": "^Push (\\d+) commits? to (.+)$",
+    "replace": "将 $1 个提交推送至 $2"
+  },
+  {
+    "pattern": "^Pushed (\\d+) commits? to (.+)\\.$",
+    "replace": "已将 $1 个提交推送至 $2。"
+  },
+  {
+    "pattern": "^Pushed to (.+)\\.$",
+    "replace": "已推送至 $1。"
+  },
+  {
+    "pattern": "^Committed to (.+)\\.$",
+    "replace": "已提交至 $1。"
+  },
+  {
+    "pattern": "^Amended commit on (.+)\\.$",
+    "replace": "已修改 $1 上的提交。"
+  },
+  {
+    "pattern": "^Detached at (.+)$",
+    "replace": "分离头指针于 $1"
+  },
+  {
+    "pattern": "^Checked out in (.+)$",
+    "replace": "已在 $1 中检出"
+  },
+  {
+    "pattern": "^Forked from (.+)$",
+    "replace": "派生自 $1"
+  },
+  {
+    "pattern": "^Worktree from (.+)$",
+    "replace": "基于 $1 创建 Worktree"
+  },
+  {
+    "pattern": "^All changes since (.+)$",
+    "replace": "自 $1 以来的所有更改"
+  },
+  {
+    "pattern": "^Approved · Code-Review \\+(\\d+)$",
+    "replace": "已批准 · 代码审核 +$1"
+  },
+  {
+    "pattern": "^In review · Code-Review (.+)$",
+    "replace": "审核中 · 代码审核 $1"
+  },
+  {
+    "pattern": "^Proceed with implementation plan and (\\d+) comments?$",
+    "replace": "继续执行实施计划及 $1 条评论"
+  },
+  {
+    "pattern": "^Enable Word Wrap(.*)$",
+    "replace": "启用自动换行$1"
+  },
+  {
+    "pattern": "^Disable Word Wrap(.*)$",
+    "replace": "禁用自动换行$1"
+  },
+  {
+    "pattern": "^Toggle Word Wrap(.*)$",
+    "replace": "切换自动换行$1"
+  },
+  {
+    "pattern": "^Unfold lines (\\d+)[–-](\\d+)$",
+    "replace": "展开第 $1–$2 行"
+  },
+  {
+    "pattern": "^Fold lines (\\d+)[–-](\\d+)$",
+    "replace": "折叠第 $1–$2 行"
+  },
+  {
+    "pattern": "^Line (\\d+) → (\\d+)$",
+    "replace": "第 $1 → $2 行"
+  },
+  {
+    "pattern": "^Line (\\d+)$",
+    "replace": "第 $1 行"
+  },
+  {
+    "pattern": "^Column (\\d+)$",
+    "replace": "第 $1 列"
+  },
+  {
+    "pattern": "^Turn: (\\d+)/(\\d+)$",
+    "replace": "轮次：$1/$2"
+  },
+  {
+    "pattern": "^Turns (\\d+)[–-](\\d+)$",
+    "replace": "第 $1–$2 轮"
+  },
+  {
+    "pattern": "^Turn (\\d+)$",
+    "replace": "第 $1 轮"
+  },
+  {
+    "pattern": "^Tot: (\\d+)/(\\d+)$",
+    "replace": "总计：$1/$2"
+  },
+  {
+    "pattern": "^Connected to (.+)$",
+    "replace": "已连接到 $1"
+  },
+  {
+    "pattern": "^Connecting to (.+?)(?:…|\\.\\.\\.)$",
+    "replace": "正在连接到 $1……"
+  },
+  {
+    "pattern": "^Connect GitHub: (.+)$",
+    "replace": "连接 GitHub：$1"
+  },
+  {
+    "pattern": "^(.+): Connect GitHub$",
+    "replace": "$1：连接 GitHub"
+  },
+  {
+    "pattern": "^Created automation \"([^\"]+)\"\\.$",
+    "replace": "已创建自动化任务“$1”。"
+  },
+  {
+    "pattern": "^Started \"([^\"]+)\"\\.$",
+    "replace": "已启动“$1”。"
+  },
+  {
+    "pattern": "^Restarted \"([^\"]+)\"\\.$",
+    "replace": "已重启“$1”。"
+  },
+  {
+    "pattern": "^Enabled \"([^\"]+)\"\\.$",
+    "replace": "已启用“$1”。"
+  },
+  {
+    "pattern": "^Resolved \"([^\"]+)\"$",
+    "replace": "已解决“$1”"
+  },
+  {
+    "pattern": "^Marked (\\d+) conversations? as read$",
+    "replace": "已将 $1 个对话标为已读"
+  },
+  {
+    "pattern": "^Sort and filter conversations \\((\\d+) active\\)$",
+    "replace": "排序和筛选对话（已启用 $1 项）"
+  },
+  {
+    "pattern": "^Where the agent runs, current: (.+) \\(([^)]+)\\)$",
+    "replace": "Agent 运行位置，当前：$1（$2）"
+  },
+  {
+    "pattern": "^Where the agent runs, current: (.+)$",
+    "replace": "Agent 运行位置，当前：$1"
+  },
+  {
+    "pattern": "^Agent permissions preset selector, current: (.+)$",
+    "replace": "Agent 权限预设选择器，当前：$1"
+  },
+  {
+    "pattern": "^Agent permissions preset: (.+?), (.+)$",
+    "replace": "Agent 权限预设：$1，$2"
+  },
+  {
+    "pattern": "^Agent finished: (.+)$",
+    "replace": "Agent 已完成：$1"
+  },
+  {
+    "pattern": "^Agent: (.+)$",
+    "replace": "Agent：$1"
+  },
+  {
+    "pattern": "^Invoked subagent: (.+)$",
+    "replace": "已调用子 Agent：$1"
+  },
+  {
+    "pattern": "^Branch, current: (.+)$",
+    "replace": "分支，当前：$1"
+  },
+  {
+    "pattern": "^Select model, current: (.+)$",
+    "replace": "选择模型，当前：$1"
+  },
+  {
+    "pattern": "^Select model with (.+)$",
+    "replace": "使用 $1 选择模型"
+  },
+  {
+    "pattern": "^Select project, current: (.+)$",
+    "replace": "选择项目，当前：$1"
+  },
+  {
+    "pattern": "^Select (.+) Theme$",
+    "replace": "选择 $1 主题"
+  },
+  {
+    "pattern": "^Model: (.+?), (.+)$",
+    "replace": "模型：$1，$2"
+  },
+  {
+    "pattern": "^Model: (.+)$",
+    "replace": "模型：$1"
+  },
+  {
+    "pattern": "^Account this MCP server uses: (.+)$",
+    "replace": "此 MCP 服务器使用的账号：$1"
+  },
+  {
+    "pattern": "^Make (.+?) the default (.+) account$",
+    "replace": "将 $1 设为默认 $2 账号"
+  },
+  {
+    "pattern": "^Secret for a new (.+) account$",
+    "replace": "新 $1 账号的密钥"
+  },
+  {
+    "pattern": "^New secret for (.+)$",
+    "replace": "$1 的新密钥"
+  },
+  {
+    "pattern": "^Secret for (.+)$",
+    "replace": "$1 的密钥"
+  },
+  {
+    "pattern": "^Auth code for (.+)$",
+    "replace": "$1 的授权码"
+  },
+  {
+    "pattern": "^Authorization code for (.+)$",
+    "replace": "$1 的授权码"
+  },
+  {
+    "pattern": "^Available AI credits: (.+)$",
+    "replace": "可用 AI 额度：$1"
+  },
+  {
+    "pattern": "^Your plan: (.+)$",
+    "replace": "您的套餐：$1"
+  },
+  {
+    "pattern": "^Cost summary: (.+)$",
+    "replace": "费用摘要：$1"
+  },
+  {
+    "pattern": "^Release channel: (.+)$",
+    "replace": "发布渠道：$1"
+  },
+  {
+    "pattern": "^Version (.+)$",
+    "replace": "版本 $1"
+  },
+  {
+    "pattern": "^Environment: (.+)$",
+    "replace": "环境：$1"
+  },
+  {
+    "pattern": "^Switch environment \\(([^)]+)\\)$",
+    "replace": "切换环境（$1）"
+  },
+  {
+    "pattern": "^System default \\(([^)]+)\\)$",
+    "replace": "系统默认（$1）"
+  },
+  {
+    "pattern": "^SSH Config \\(([^)]+)\\)$",
+    "replace": "SSH 配置（$1）"
+  },
+  {
+    "pattern": "^SSH config: (.+)$",
+    "replace": "SSH 配置：$1"
+  },
+  {
+    "pattern": "^Language server: (.+)$",
+    "replace": "语言服务器：$1"
+  },
+  {
+    "pattern": "^MCP App: (.+)$",
+    "replace": "MCP 应用：$1"
+  },
+  {
+    "pattern": "^Web app: (.+)$",
+    "replace": "Web 应用：$1"
+  },
+  {
+    "pattern": "^App view for (.+)$",
+    "replace": "$1 的应用视图"
+  },
+  {
+    "pattern": "^Browser task: \"([^\"]+)\"$",
+    "replace": "浏览器任务：“$1”"
+  },
+  {
+    "pattern": "^Code search: \"([^\"]+)\"$",
+    "replace": "代码搜索：“$1”"
+  },
+  {
+    "pattern": "^Task \"([^\"]+)\"$",
+    "replace": "任务“$1”"
+  },
+  {
+    "pattern": "^Command: (.+)$",
+    "replace": "命令：$1"
+  },
+  {
+    "pattern": "^Wants to run: (.+)$",
+    "replace": "请求运行：$1"
+  },
+  {
+    "pattern": "^Read URL: (.+)$",
+    "replace": "已读取 URL：$1"
+  },
+  {
+    "pattern": "^Listed directory (.+)$",
+    "replace": "已列出目录 $1"
+  },
+  {
+    "pattern": "^Typed '([^']+)' in Browser$",
+    "replace": "已在浏览器中输入“$1”"
+  },
+  {
+    "pattern": "^Typing '([^']+)' in Browser$",
+    "replace": "正在浏览器中输入“$1”"
+  },
+  {
+    "pattern": "^Fix with Agent: (.+)$",
+    "replace": "使用 Agent 修复：$1"
+  },
+  {
+    "pattern": "^Filter skills and rules: (.+)$",
+    "replace": "筛选技能与规则：$1"
+  },
+  {
+    "pattern": "^Side question \\(conversation ([^)]+)\\): (.+)$",
+    "replace": "侧边提问（对话 $1）：$2"
+  },
+  {
+    "pattern": "^Side Question: (.+)$",
+    "replace": "侧边提问：$1"
+  },
+  {
+    "pattern": "^Help: (.+)$",
+    "replace": "帮助：$1"
+  },
+  {
+    "pattern": "^You: (.+)$",
+    "replace": "您：$1"
+  },
+  {
+    "pattern": "^Message from (.+)$",
+    "replace": "来自 $1 的消息"
+  },
+  {
+    "pattern": "^Re: (.+?) — (.+)$",
+    "replace": "回复：$1 — $2"
+  },
+  {
+    "pattern": "^Re: (.+?) — $",
+    "replace": "回复：$1 — "
+  },
+  {
+    "pattern": "^Revoke all: (.+)$",
+    "replace": "全部撤销：$1"
+  },
+  {
+    "pattern": "^Revoke: (.+)$",
+    "replace": "撤销：$1"
+  },
+  {
+    "pattern": "^Dismiss: (.+)$",
+    "replace": "忽略：$1"
+  },
+  {
+    "pattern": "^Dismissed: (.+)$",
+    "replace": "已忽略：$1"
+  },
+  {
+    "pattern": "^Keep: (.+)$",
+    "replace": "保留：$1"
+  },
+  {
+    "pattern": "^Requires manual confirmation: (.+)$",
+    "replace": "需要手动确认：$1"
+  },
+  {
+    "pattern": "^Required to (.+?): (.+)$",
+    "replace": "执行 $1 所需：$2"
+  },
+  {
+    "pattern": "^Skip \\(([^)]+)\\), Skip All \\(([^)]+)\\)$",
+    "replace": "跳过（$1），全部跳过（$2）"
+  },
+  {
+    "pattern": "^Run (.+) now$",
+    "replace": "立即运行 $1"
+  },
+  {
+    "pattern": "^More actions for (.+)$",
+    "replace": "$1 的更多操作"
+  },
+  {
+    "pattern": "^More options for (.+)$",
+    "replace": "$1 的更多选项"
+  },
+  {
+    "pattern": "^More for (.+)$",
+    "replace": "$1 的更多内容"
+  },
+  {
+    "pattern": "^Details for (.+)$",
+    "replace": "$1 的详细信息"
+  },
+  {
+    "pattern": "^Label for (.+)$",
+    "replace": "$1 的标签"
+  },
+  {
+    "pattern": "^Shortcut (.+?) for (.+)$",
+    "replace": "$2 的快捷键 $1"
+  },
+  {
+    "pattern": "^Hide (.+) from this list$",
+    "replace": "从此列表中隐藏 $1"
+  },
+  {
+    "pattern": "^Hidden by policy \\(([^)]+)\\)\\.$",
+    "replace": "已按策略隐藏（$1）。"
+  },
+  {
+    "pattern": "^Pin Entire (.+)$",
+    "replace": "置顶整个 $1"
+  },
+  {
+    "pattern": "^Managed by the (.+) automation$",
+    "replace": "由 $1 自动化任务管理"
+  },
+  {
+    "pattern": "^Managed by the (.+) plugin$",
+    "replace": "由 $1 插件管理"
+  },
+  {
+    "pattern": "^Plugins in (.+)$",
+    "replace": "$1 中的插件"
+  },
+  {
+    "pattern": "^Build with (.+) Plugins$",
+    "replace": "使用 $1 插件构建"
+  },
+  {
+    "pattern": "^UI Plugin (.+)(?<![.?!])$",
+    "replace": "UI 插件 $1"
+  },
+  {
+    "pattern": "^Allowed in (.+)$",
+    "replace": "已在 $1 中允许"
+  },
+  {
+    "pattern": "^Self \\(([^)]+)\\)$",
+    "replace": "自己（$1）"
+  },
+  {
+    "pattern": "^Comment \\((\\d+)\\)$",
+    "replace": "评论（$1）"
+  },
+  {
+    "pattern": "^Comment on page (\\d+)$",
+    "replace": "第 $1 页上的评论"
+  },
+  {
+    "pattern": "^Bounding box on page (\\d+)$",
+    "replace": "第 $1 页上的选框"
+  },
+  {
+    "pattern": "^Search match on page (\\d+)$",
+    "replace": "第 $1 页上的搜索匹配项"
+  },
+  {
+    "pattern": "^Multiple markers near page (\\d+)$",
+    "replace": "第 $1 页附近有多个标记"
+  },
+  {
+    "pattern": "^Multiple search matches near page (\\d+)$",
+    "replace": "第 $1 页附近有多个搜索匹配项"
+  },
+  {
+    "pattern": "^Scroll to: (.+?) on page (\\d+)$",
+    "replace": "滚动至第 $2 页的 $1"
+  },
+  {
+    "pattern": "^(.+) annotation on page (\\d+)$",
+    "replace": "第 $2 页上的 $1 批注"
+  },
+  {
+    "pattern": "^Started voice chat · (.+)$",
+    "replace": "已开始语音对话 · $1"
+  },
+  {
+    "pattern": "^Stopped voice chat · (.+)$",
+    "replace": "已停止语音对话 · $1"
+  },
+  {
+    "pattern": "^Choose (.+?)'s Voice$",
+    "replace": "选择 $1 的语音"
+  },
+  {
+    "pattern": "^Voice [Ss]peed, (.+)$",
+    "replace": "语速：$1"
+  },
+  {
+    "pattern": "^Playback speed (\\d+(?:\\.\\d+)?)x$",
+    "replace": "播放速度 $1 倍"
+  },
+  {
+    "pattern": "^Zoom (\\d+(?:\\.\\d+)?)%, reset to fit$",
+    "replace": "缩放 $1%，点击重置以适应窗口"
+  },
+  {
+    "pattern": "^Generate with (.+) 🍌$",
+    "replace": "使用 $1 生成 🍌"
+  },
+  {
+    "pattern": "^Generated with (.+) 🍌$",
+    "replace": "由 $1 生成 🍌"
+  },
+  {
+    "pattern": "^Generating with (.+) 🍌$",
+    "replace": "正在使用 $1 生成 🍌"
+  },
+  {
+    "pattern": "^Generated image: \"([^\"]+)\"$",
+    "replace": "已生成图片：“$1”"
+  },
+  {
+    "pattern": "^Enlarged media: (.+)$",
+    "replace": "已放大媒体：$1"
+  },
+  {
+    "pattern": "^Image: (.+)$",
+    "replace": "图片：$1"
+  },
+  {
+    "pattern": "^User uploaded media (\\d+)$",
+    "replace": "用户上传的媒体 $1"
+  },
+  {
+    "pattern": "^Artifact image (\\d+)$",
+    "replace": "产物图片 $1"
+  },
+  {
+    "pattern": "^Image (\\d+)$",
+    "replace": "图片 $1"
+  },
+  {
+    "pattern": "^Live preview unavailable · (.+)$",
+    "replace": "实时预览不可用 · $1"
+  },
+  {
+    "pattern": "^Preview unavailable — (.+)$",
+    "replace": "预览不可用 — $1"
+  },
+  {
+    "pattern": "^Unnamed Agent (\\d+)$",
+    "replace": "未命名 Agent $1"
+  },
+  {
+    "pattern": "^Unnamed skill (\\d+)$",
+    "replace": "未命名技能 $1"
+  },
+  {
+    "pattern": "^Conversation (\\d+)$",
+    "replace": "对话 $1"
+  },
+  {
+    "pattern": "^Automation (\\d+)$",
+    "replace": "自动化任务 $1"
+  },
+  {
+    "pattern": "^Side panel (\\d+)$",
+    "replace": "侧边面板 $1"
+  },
+  {
+    "pattern": "^Aux pane (\\d+)$",
+    "replace": "辅助面板 $1"
+  },
+  {
+    "pattern": "^Message (\\d+)$",
+    "replace": "消息 $1"
+  },
+  {
+    "pattern": "^Source (\\d+)$",
+    "replace": "来源 $1"
+  },
+  {
+    "pattern": "^Rule (\\d+)$",
+    "replace": "规则 $1"
+  },
+  {
+    "pattern": "^Bar (\\d+)$",
+    "replace": "柱形 $1"
+  },
+  {
+    "pattern": "^Loading (.+?)(?:…|\\.\\.\\.)$",
+    "replace": "正在加载 $1……"
+  },
+  {
+    "pattern": "^Creating (.+?)(?:…|\\.\\.\\.)$",
+    "replace": "正在创建 $1……"
+  },
+  {
+    "pattern": "^New (.+?)(?:…|\\.\\.\\.)$",
+    "replace": "新建 $1……"
+  },
+  {
+    "pattern": "^Matches (.+)$",
+    "replace": "匹配 $1"
+  },
+  {
+    "pattern": "^Updated (.+?), (.+)$",
+    "replace": "已更新 $1，$2"
+  },
+  {
+    "pattern": "^(.+) \\(Default\\)$",
+    "replace": "$1（默认）"
+  },
+  {
+    "pattern": "^(.+) \\(Archived\\)$",
+    "replace": "$1（已归档）"
+  },
+  {
+    "pattern": "^(.+) \\(Remote\\)$",
+    "replace": "$1（远程）"
+  },
+  {
+    "pattern": "^(.+) \\(disabled by admin\\)$",
+    "replace": "$1（已被管理员禁用）"
+  },
+  {
+    "pattern": "^(.+) \\(Error ID: ([^)]+)\\)$",
+    "replace": "$1（错误 ID：$2）"
+  },
+  {
+    "pattern": "^(.+) \\(excluded by current filter\\)$",
+    "replace": "$1（已被当前筛选器排除）"
+  },
+  {
+    "pattern": "^(.+) \\(incompatible with current filter\\)$",
+    "replace": "$1（与当前筛选器不兼容）"
+  },
+  {
+    "pattern": "^(.+) \\(experimental\\)$",
+    "replace": "$1（实验性）"
+  },
+  {
+    "pattern": "^(.+) \\(flattened\\)$",
+    "replace": "$1（已展平）"
+  },
+  {
+    "pattern": "^(.+) \\(latest\\)$",
+    "replace": "$1（最新）"
+  },
+  {
+    "pattern": "^(.+) \\(mapped\\)$",
+    "replace": "$1（已映射）"
+  },
+  {
+    "pattern": "^(.+) \\(unavailable\\)$",
+    "replace": "$1（不可用）"
+  },
+  {
+    "pattern": "^(.+) \\(write-in\\)$",
+    "replace": "$1（自定义填写）"
+  },
+  {
+    "pattern": "^(.+) · sign in for more$",
+    "replace": "$1 · 登录以获取更多"
+  },
+  {
+    "pattern": "^(.+) · target$",
+    "replace": "$1 · 目标"
+  },
+  {
+    "pattern": "^(.+) · This computer$",
+    "replace": "$1 · 本机"
+  },
+  {
+    "pattern": "^(.+?) — Inserts: (.+)$",
+    "replace": "$1 — 插入：$2"
+  },
+  {
+    "pattern": "^(.+?) — Toggles: (.+)$",
+    "replace": "$1 — 切换：$2"
+  },
+  {
+    "pattern": "^(.+): ([^ ]+) tokens$",
+    "replace": "$1：$2 个 Token"
+  },
+  {
+    "pattern": "^(.+), comma-separated$",
+    "replace": "$1，以逗号分隔"
+  },
+  {
+    "pattern": "^(.+), setup required$",
+    "replace": "$1，需要配置"
+  },
+  {
+    "pattern": "^(.+), error$",
+    "replace": "$1，出错"
+  },
+  {
+    "pattern": "^(.+) is read-only$",
+    "replace": "$1 为只读"
+  },
+  {
+    "pattern": "^(.+) rejected \\(([^)]+)\\)$",
+    "replace": "$1 已拒绝（$2）"
+  },
+  {
+    "pattern": "^(.+) Update failed$",
+    "replace": "$1 更新失败"
+  },
+  {
+    "pattern": "^(.+) color picker$",
+    "replace": "$1 颜色选择器"
+  },
+  {
+    "pattern": "^(.+) download progress$",
+    "replace": "$1 下载进度"
+  },
+  {
+    "pattern": "^(.+) target filter$",
+    "replace": "$1 目标筛选器"
+  },
+  {
+    "pattern": "^(.+) terminal:$",
+    "replace": "$1 终端："
+  },
+  {
+    "pattern": "^([^.!?\n]{1,40}) Settings$",
+    "replace": "$1 设置"
+  },
+  {
+    "pattern": "^([^.!?\n]{1,40}) Name$",
+    "replace": "$1 名称"
+  },
+  {
+    "pattern": "^([^\n]{1,120}) says$",
+    "replace": "$1 显示"
+  },
+  {
+    "pattern": "^Open (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "打开 $1"
+  },
+  {
+    "pattern": "^Close (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "关闭 $1"
+  },
+  {
+    "pattern": "^Delete (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "删除 $1"
+  },
+  {
+    "pattern": "^Deleted (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "已删除 $1"
+  },
+  {
+    "pattern": "^Remove (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "移除 $1"
+  },
+  {
+    "pattern": "^Configure (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "配置 $1"
+  },
+  {
+    "pattern": "^Add (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "添加 $1"
+  },
+  {
+    "pattern": "^Adding (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在添加 $1"
+  },
+  {
+    "pattern": "^Connect (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "连接 $1"
+  },
+  {
+    "pattern": "^Disconnect (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "断开 $1"
+  },
+  {
+    "pattern": "^Reconnect (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "重新连接 $1"
+  },
+  {
+    "pattern": "^Enable (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "启用 $1"
+  },
+  {
+    "pattern": "^Pause (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "暂停 $1"
+  },
+  {
+    "pattern": "^Resume (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "继续 $1"
+  },
+  {
+    "pattern": "^Stop (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "停止 $1"
+  },
+  {
+    "pattern": "^Stopping (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在停止 $1"
+  },
+  {
+    "pattern": "^Restart (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "重启 $1"
+  },
+  {
+    "pattern": "^Mute (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "静音 $1"
+  },
+  {
+    "pattern": "^Unmute (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "取消静音 $1"
+  },
+  {
+    "pattern": "^Archive (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "归档 $1"
+  },
+  {
+    "pattern": "^Unpin (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "取消置顶 $1"
+  },
+  {
+    "pattern": "^Install (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "安装 $1"
+  },
+  {
+    "pattern": "^Apply (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "应用 $1"
+  },
+  {
+    "pattern": "^Applied (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "已应用 $1"
+  },
+  {
+    "pattern": "^Commit (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "提交 $1"
+  },
+  {
+    "pattern": "^Copy (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "复制 $1"
+  },
+  {
+    "pattern": "^Toggle (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "切换 $1"
+  },
+  {
+    "pattern": "^View (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "查看 $1"
+  },
+  {
+    "pattern": "^Viewed (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "已查看 $1"
+  },
+  {
+    "pattern": "^Show (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "显示 $1"
+  },
+  {
+    "pattern": "^Send (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "发送 $1"
+  },
+  {
+    "pattern": "^Creating (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在创建 $1"
+  },
+  {
+    "pattern": "^Created (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "已创建 $1"
+  },
+  {
+    "pattern": "^Editing (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在编辑 $1"
+  },
+  {
+    "pattern": "^Edited (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "已编辑 $1"
+  },
+  {
+    "pattern": "^Updated (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "已更新 $1"
+  },
+  {
+    "pattern": "^Closed (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "已关闭 $1"
+  },
+  {
+    "pattern": "^Opening (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在打开 $1"
+  },
+  {
+    "pattern": "^Running (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在运行 $1"
+  },
+  {
+    "pattern": "^Reading (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在读取 $1"
+  },
+  {
+    "pattern": "^Searching (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在搜索 $1"
+  },
+  {
+    "pattern": "^Listing (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在列出 $1"
+  },
+  {
+    "pattern": "^Scrolling (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在滚动 $1"
+  },
+  {
+    "pattern": "^Pressing (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在按下 $1"
+  },
+  {
+    "pattern": "^Waiting for (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在等待 $1"
+  },
+  {
+    "pattern": "^Waiting on (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在等待 $1"
+  },
+  {
+    "pattern": "^Using (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "正在使用 $1"
+  },
+  {
+    "pattern": "^Triggered (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "已触发 $1"
+  },
+  {
+    "pattern": "^Explored (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "已探索 $1"
+  },
+  {
+    "pattern": "^Hid (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "已隐藏 $1"
+  },
+  {
+    "pattern": "^Set up (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "配置 $1"
+  },
+  {
+    "pattern": "^Back to (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "返回 $1"
+  },
+  {
+    "pattern": "^Work in (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$",
+    "replace": "在 $1 中工作"
+  },
+  {
+    "pattern": "^Work locally on (.+)(?<![.?!])$",
+    "replace": "在 $1 上本地工作"
+  }
+]

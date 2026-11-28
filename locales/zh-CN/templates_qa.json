@@ -1,0 +1,19 @@
+[
+  { "pattern": "^Select Environment \\((.+)\\)$", "replace": "选择环境（$1）" },
+  { "pattern": "^Available AI credits:\\s*(.+)$", "replace": "可用 AI 额度：$1" },
+  { "pattern": "^When toggled on, (.+) will use your AI credits to fulfill model requests once you're out of model quota\\. \\1 will always use your model quota first before using AI credits\\.$", "replace": "开启后，当您的模型配额用尽时，$1 将使用 AI 额度处理模型请求。系统始终优先消耗模型配额，再使用 AI 额度。" },
+  { "pattern": "^When toggled on, (.+) collects usage data to help Google enhance performance and features\\.$", "replace": "开启后，$1 将收集使用情况数据，以帮助 Google 改进产品性能与功能。" },
+  { "pattern": "^Receive product updates, tips, and promotions from Google (.+) via email\\.$", "replace": "通过电子邮件接收来自 Google $1 的产品更新、使用技巧与推广资讯。" },
+  { "pattern": "^Models within this group:\\s*(.+)$", "replace": "此分组包含的模型：$1" },
+  { "pattern": "^No automations match [“\"](.+)[”\"]\\.?$", "replace": "没有匹配“$1”的自动化任务。" },
+  { "pattern": "^No automations yet$", "replace": "暂无自动化任务" },
+  { "pattern": "^SonarQube is the AI code quality and security verification platform used by millions of developers.*$", "replace": "SonarQube 是数百万开发者信赖的 AI 代码质量与安全验证平台，可在 Agent 编码闭环中自动执行 7,500+ 项规则以捕获 Bug、漏洞与密钥泄漏。" },
+  { "pattern": "^Google does not control the availability or functionality of third party developer tools\\..*$", "replace": "Google 不控制第三方开发工具的可用性或功能。与您的 Antigravity 实例连接的第三方开发工具中的数据可能会与 Google 共享，Google 将依据《Google 隐私权政策》保护此类数据。" },
+  { "pattern": "^Build applications and shell workflows with the Gemini Interactions API, Decisions API, Live API, Genie 4 interactive worlds, and Gemini API CLI.*$", "replace": "使用 Gemini Interactions API、Decisions API、Live API、Genie 4 交互式世界与 Gemini API CLI 构建应用和终端工作流，支持文本、图像、视频、语音、音乐生成及实时多模态代理。" },
+  { "pattern": "^Google Cloud guidance for coding agents: first-project onboarding, authentication and credential selection.*$", "replace": "面向编程 Agent 的 Google Cloud 指南：首项目引导、身份认证与凭据选择、gcloud CLI 安全校验，内置 Google Developer Knowledge MCP 服务器。" },
+  { "pattern": "^This plugin provides a specialized suite of skills for data engineers and database practitioners working on Google Cloud\\..*$", "replace": "面向 Google Cloud 数据工程师与数据库从业者的专业技能套件，支持通过自然语言在编程 Agent 中完成数据架构设计与数据库开发。" },
+  { "pattern": "^Teamwork Graph CLI is Atlassian's agent-first interface to your entire work context: Jira issues, Confluence pages, Bitbucket PRs.*$", "replace": "Teamwork Graph CLI 是 Atlassian 面向 Agent 打造的全工作上下文接口，覆盖 Jira 问题、Confluence 页面、Bitbucket PR 及关联第三方数据源。" },
+  { "pattern": "^Official plugin for Dart and Flutter that installs Flutter/Dart Skills, Rules, Custom Agents, and Dart MCP server.*$", "replace": "Dart 与 Flutter 官方插件，集成 Flutter/Dart 技能、规则、自定义 Agent 与 Dart MCP 服务器，助力构建跨移动端、Web、桌面与嵌入式设备的原生编译应用。" },
+  { "pattern": "^Official Antigravity plugin for MongoDB Atlas \\(hosted MCP Server \\+ Skills\\)\\..*$", "replace": "MongoDB Atlas 官方插件（托管 MCP 服务器 + 技能），用于连接 Atlas、探索数据、管理集合、优化查询并应用开发最佳实践。" },
+  { "pattern": "^Robotics skills for any robot: 3D perception, collision-free motion planning, visual servoing.*$", "replace": "通用机器人开发技能：涵盖 3D 感知、无碰撞运动规划、视觉伺服、真机部署、Sim2Real、MuJoCo 仿真与 3D 资产审计。" }
+]

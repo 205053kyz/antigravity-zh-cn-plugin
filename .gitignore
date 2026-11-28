@@ -1,0 +1,12 @@
+# Local backups, staging builds, and locally generated ASAR artifacts
+backup/
+build/
+dist_output/
+extracted_asar/
+extracted_ui/
+analysis/
+*.asar
+*.orig
+*.log
+.DS_Store
+Thumbs.db
