@@ -1,0 +1,16 @@
+[
+  { "pattern": "^Copy link to (.+)$", "replace": "复制 $1 的链接" },
+  { "pattern": "^\"(.+)\" \\(trigger ID: (.+)\\)$", "replace": "“$1”（触发器 ID：$2）" },
+  { "pattern": "^(\\d+) others$", "replace": "其他 $1 人" },
+  { "pattern": "^(\\d+) people$", "replace": "$1 人" },
+  { "pattern": "^Couldn't fetch the (.+)'s title\\.$", "replace": "无法获取该 $1 的标题。" },
+  { "pattern": "^Couldn't load (.+) title$", "replace": "无法加载 $1 标题" },
+  { "pattern": "^Edit (.+) in chat$", "replace": "在对话中编辑 $1" },
+  { "pattern": "^Enabling (?!.*\\b(?:a|an|the|my|your|our|to|from|into|that|with|about|across)\\b\\s)(.+)(?<![.?!])$", "replace": "正在启用 $1" },
+  { "pattern": "^Hid (.+) from sidebar$", "replace": "已从侧边栏隐藏 $1" },
+  { "pattern": "^React with (.+)$", "replace": "使用 $1 回应" },
+  { "pattern": "^Retry loading sign-in for (.+)$", "replace": "重试加载 $1 的登录页面" },
+  { "pattern": "^Thinking for (\\d+(?:\\.\\d+)?)s(?:\\u2026|\\.\\.\\.)$", "replace": "已思考 $1 秒……" },
+  { "pattern": "^Timed out fetching the (.+)'s title\\.$", "replace": "获取该 $1 标题超时。" },
+  { "pattern": "^You don't have access to this (.+), so its title couldn't be added\\.$", "replace": "您没有访问此 $1 的权限，因此无法添加其标题。" }
+]

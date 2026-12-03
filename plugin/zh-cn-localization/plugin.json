@@ -1,7 +1,7 @@
 {
   "name": "zh-cn-localization",
   "displayName": "简体中文汉化 (zh-CN)",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Antigravity 专业简体中文（zh-CN）界面汉化插件：覆盖菜单、设置、侧边栏、插件市场、弹窗、通知与动态文案，严格保留代码与专业英文术语。",
   "logo": "assets/logo.svg",
   "author": "Antigravity zh-CN Localization",
