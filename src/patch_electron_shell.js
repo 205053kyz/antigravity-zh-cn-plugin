@@ -617,6 +617,63 @@ const notificationAPI = {
     return s;
   }));
 
+  // 15. dist/computer/computerTray.js (v2.38.0+ Computer Use native notification)
+  if (fs.existsSync(path.join(buildDistDir, 'computer/computerTray.js'))) {
+    patched.push(patchFile(buildDistDir, 'computer/computerTray.js', (s, f) => {
+      return replaceExact(
+        s,
+        `                title: row.status === 'needs_confirmation'
+                    ? 'An agent needs your confirmation'
+                    : 'An agent needs your permission',`,
+        `                title: row.status === 'needs_confirmation'
+                    ? '有 Agent 需要您的确认'
+                    : '有 Agent 需要您的权限',`,
+        f
+      );
+    }));
+  }
+
+  // 16. dist/computer/desktopTrayController.js (v2.38.0+ Computer Use tray menu)
+  if (fs.existsSync(path.join(buildDistDir, 'computer/desktopTrayController.js'))) {
+    patched.push(patchFile(buildDistDir, 'computer/desktopTrayController.js', (s, f) => {
+      s = replaceExact(
+        s,
+        `const STATUS_TEXT = {
+    needs_confirmation: 'Needs confirmation',
+    needs_permission: 'Needs permission',
+    in_control: "You're in control",
+    working: 'Working',
+};`,
+        `const STATUS_TEXT = {
+    needs_confirmation: '等待确认',
+    needs_permission: '等待授权',
+    in_control: '当前由您接管',
+    working: '处理中',
+};`,
+        f
+      );
+      s = replaceExact(
+        s,
+        `    items.push({ label: 'Review in Hub', click: () => a.review(r) });
+    items.push({
+        // Escape '&' as '&&' for Electron Menu.buildFromTemplate accelerator mnemonic.
+        label: r.status === 'needs_confirmation' ? 'Deny && Stop' : 'Stop',`,
+        `    items.push({ label: '在 Hub 中查看', click: () => a.review(r) });
+    items.push({
+        // Escape '&' as '&&' for Electron Menu.buildFromTemplate accelerator mnemonic.
+        label: r.status === 'needs_confirmation' ? '拒绝并停止' : '停止',`,
+        f
+      );
+      s = replaceExact(
+        s,
+        `        { id: exports.TRAY_STOP_ALL_ID, label: 'Stop all agents', click: () => a.stopAll() },`,
+        `        { id: exports.TRAY_STOP_ALL_ID, label: '停止所有 Agent', click: () => a.stopAll() },`,
+        f
+      );
+      return s;
+    }));
+  }
+
   return patched;
 }
 

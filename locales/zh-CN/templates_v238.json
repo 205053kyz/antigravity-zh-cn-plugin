@@ -1,0 +1,338 @@
+[
+  {
+    "pattern": "^File path \"(.+)\" is too long for tar archive\\.$",
+    "replace": "文件路径“$1”过长，无法写入 tar 归档。"
+  },
+  {
+    "pattern": "^Search (.+?)(?:…|\\.\\.\\.)$",
+    "replace": "搜索 $1……"
+  },
+  {
+    "pattern": "^(\\d+(?:[.,]\\d+)?[KMB]?)\\s+users$",
+    "replace": "$1 名用户"
+  },
+  {
+    "pattern": "^Clone from (.+)$",
+    "replace": "从 $1 克隆"
+  },
+  {
+    "pattern": "^Configure what the agent can do in local and (.+) conversations\\.$",
+    "replace": "配置 Agent 在本地及 $1 对话中可执行的操作。"
+  },
+  {
+    "pattern": "^Failed to upload (.+)\\.$",
+    "replace": "上传 $1 失败。"
+  },
+  {
+    "pattern": "^File \"(.+)\" exceeds the 256 KiB per-file limit\\.$",
+    "replace": "文件“$1”超出单文件 256 KiB 的大小限制。"
+  },
+  {
+    "pattern": "^Folder \"(.+)\" exceeds the 100-file limit\\.$",
+    "replace": "文件夹“$1”超出 100 个文件的数量限制。"
+  },
+  {
+    "pattern": "^Folder \"(.+)\" exceeds the 2 MiB uncompressed size limit\\.$",
+    "replace": "文件夹“$1”超出 2 MiB 的未压缩体积限制。"
+  },
+  {
+    "pattern": "^Folder \"(.+)\" exceeds the maximum depth of 16\\.$",
+    "replace": "文件夹“$1”超出最大目录深度（16 层）。"
+  },
+  {
+    "pattern": "^Folder \"(.+)\" must contain a SKILL\\.md file at its root\\.$",
+    "replace": "文件夹“$1”的根目录必须包含 SKILL.md 文件。"
+  },
+  {
+    "pattern": "^Folder \"(.+)\" is empty\\.$",
+    "replace": "文件夹“$1”为空。"
+  },
+  {
+    "pattern": "^No cookies found for (.+) in Chrome\\.$",
+    "replace": "在 Chrome 中未找到 $1 的 Cookie。"
+  },
+  {
+    "pattern": "^(.+) · This computer(.*)$",
+    "replace": "$1 · 本机$2"
+  },
+  {
+    "pattern": "^(\\d+) agents are busy$",
+    "replace": "$1 个 Agent 正在忙碌"
+  },
+  {
+    "pattern": "^(\\d+) banked resets?$",
+    "replace": "$1 次备用重置"
+  },
+  {
+    "pattern": "^(\\d+) cookies? for (.+)$",
+    "replace": "$2 的 $1 个 Cookie"
+  },
+  {
+    "pattern": "^(.+) couldn't save this change\\. Try again\\.$",
+    "replace": "$1 无法保存此更改，请重试。"
+  },
+  {
+    "pattern": "^(.+) couldn't save this choice\\. Choose an option below instead\\.$",
+    "replace": "$1 无法保存此选择，请改选下方其他选项。"
+  },
+  {
+    "pattern": "^(.+) has stopped; other agents keep working\\. The tab is yours until you select Done\\.$",
+    "replace": "$1 已停止，其他 Agent 将继续运行。在您点击“完成”之前，此标签页由您控制。"
+  },
+  {
+    "pattern": "^(.+) is offline$",
+    "replace": "$1 已离线"
+  },
+  {
+    "pattern": "^(\\d+) left$",
+    "replace": "剩余 $1 次"
+  },
+  {
+    "pattern": "^(\\d+) sites?$",
+    "replace": "$1 个网站"
+  },
+  {
+    "pattern": "^(\\d+) skills? uploaded to Remote$",
+    "replace": "已将 $1 个技能上传至远程"
+  },
+  {
+    "pattern": "^(.+) uploaded to Remote$",
+    "replace": "已将 $1 上传至远程"
+  },
+  {
+    "pattern": "^(.+) waits while you use its tab; other agents keep working\\. Select Done to hand the tab back\\.$",
+    "replace": "在您使用此标签页期间，$1 将保持等待，其他 Agent 继续运行。点击“完成”即可交还标签页控制权。"
+  },
+  {
+    "pattern": "^(.+), Offline$",
+    "replace": "$1，已离线"
+  },
+  {
+    "pattern": "^(\\d+(?:\\.\\d+)?)% of the context window used$",
+    "replace": "已使用 $1% 的上下文窗口"
+  },
+  {
+    "pattern": "^Allow stays disabled until (.+) verifies this app\\. You can wait, retry, or deny\\.$",
+    "replace": "在 $1 验证此应用之前，“允许”按钮保持禁用。您可以等待、重试或拒绝。"
+  },
+  {
+    "pattern": "^Already saved in (.+)$",
+    "replace": "已保存于 $1"
+  },
+  {
+    "pattern": "^Always allow (.+) \\(still asks before deleting or sending\\)$",
+    "replace": "始终允许 $1（删除或发送前仍会询问）"
+  },
+  {
+    "pattern": "^Always isn't offered for (.+): it can reach your messages, files or the web\\.$",
+    "replace": "不支持对 $1 设置“始终允许”：它可访问您的消息、文件或网络。"
+  },
+  {
+    "pattern": "^Already turned on (.+)\\?$",
+    "replace": "已开启 $1？"
+  },
+  {
+    "pattern": "^Allow, ask, or block websites the agent can visit in the browser or read directly \\(same list as General → Permissions\\)\\. Browser subagent requires (.+)\\.$",
+    "replace": "设置允许、询问或阻止 Agent 在浏览器中访问或直接读取的网站（与“常规 → 权限”共享同一列表）。浏览器子 Agent 需要 $1。"
+  },
+  {
+    "pattern": "^Changes take effect after restarting (.+)\\.$",
+    "replace": "更改将在重启 $1 后生效。"
+  },
+  {
+    "pattern": "^Click again in (.+)\\.$",
+    "replace": "请在 $1 中再次点击。"
+  },
+  {
+    "pattern": "^Configure global network secrets and environment variables for your (.+) environments\\.$",
+    "replace": "为您的 $1 环境配置全局网络密钥和环境变量。"
+  },
+  {
+    "pattern": "^Configure global network secrets for your (.+) environments\\.$",
+    "replace": "为您的 $1 环境配置全局网络密钥。"
+  },
+  {
+    "pattern": "^Connect an account for (.+) so the agent can run automations while you're offline\\.$",
+    "replace": "为 $1 关联账号，以便 Agent 在您离线时仍可运行自动化任务。"
+  },
+  {
+    "pattern": "^Context window (\\d+(?:\\.\\d+)?)% full$",
+    "replace": "上下文窗口已用 $1%"
+  },
+  {
+    "pattern": "^Context window about (\\d+(?:\\.\\d+)?)% full, compacted since the last response$",
+    "replace": "上下文窗口已用约 $1%（自上次回复后已压缩）"
+  },
+  {
+    "pattern": "^Controls permissions for (.+) conversations\\.$",
+    "replace": "控制 $1 对话的权限。"
+  },
+  {
+    "pattern": "^Could not import cookies for (.+)\\.$",
+    "replace": "无法导入 $1 的 Cookie。"
+  },
+  {
+    "pattern": "^Couldn't import cookies for (.+)\\. Try again\\.$",
+    "replace": "无法导入 $1 的 Cookie，请重试。"
+  },
+  {
+    "pattern": "^Couldn[’']t verify this app with (.+)\\. Allow stays disabled — deny this request\\.$",
+    "replace": "无法通过 $1 验证此应用。“允许”按钮保持禁用——请拒绝此请求。"
+  },
+  {
+    "pattern": "^Couldn[’']t verify this app with (.+)\\. Allow stays disabled — retry or deny\\.$",
+    "replace": "无法通过 $1 验证此应用。“允许”按钮保持禁用——请重试或拒绝。"
+  },
+  {
+    "pattern": "^Enter a value for (.+)\\.$",
+    "replace": "请输入 $1 的值。"
+  },
+  {
+    "pattern": "^Enter your (.+) to connect an account\\.$",
+    "replace": "请输入您的 $1 以关联账号。"
+  },
+  {
+    "pattern": "^Enter your (.+) to continue to OAuth sign-in\\.$",
+    "replace": "请输入您的 $1 以继续 OAuth 登录。"
+  },
+  {
+    "pattern": "^Imported (\\d+) cookies? from (.+) and reloaded (.+)\\.$",
+    "replace": "已从 $2 导入 $1 个 Cookie 并重新加载 $3。"
+  },
+  {
+    "pattern": "^Imported (.+) for (.+) from (.+)\\.(.*)$",
+    "replace": "已从 $3 为 $2 导入 $1。$4"
+  },
+  {
+    "pattern": "^Imported (.+) for (.+); couldn't import (.+)\\.$",
+    "replace": "已为 $2 导入 $1；未能导入 $3。"
+  },
+  {
+    "pattern": "^Its (.+) appear when it reconnects\\.$",
+    "replace": "待其重新连接后，其 $1 将会显示。"
+  },
+  {
+    "pattern": "^Keyboard input for (.+)$",
+    "replace": "$1 的键盘输入"
+  },
+  {
+    "pattern": "^Last used (.+)$",
+    "replace": "上次使用：$1"
+  },
+  {
+    "pattern": "^Live browser view unavailable: (.+)$",
+    "replace": "实时浏览器视图不可用：$1"
+  },
+  {
+    "pattern": "^Live tab of (.+)$",
+    "replace": "$1 的实时标签页"
+  },
+  {
+    "pattern": "^Location: (.+)$",
+    "replace": "位置：$1"
+  },
+  {
+    "pattern": "^Managed by (.+)$",
+    "replace": "由 $1 管理"
+  },
+  {
+    "pattern": "^Messaging subagents isn't supported in (.+) conversations yet\\.$",
+    "replace": "$1 对话暂不支持向子 Agent 发送消息。"
+  },
+  {
+    "pattern": "^Never allow (.+)$",
+    "replace": "永不允许 $1"
+  },
+  {
+    "pattern": "^No server is listening on port (\\d+) inside the (.+) workspace\\. Start it, or ask the agent to, then retry\\.$",
+    "replace": "$2 工作区内的端口 $1 上没有正在监听的服务。请手动启动或让 Agent 启动该服务后重试。"
+  },
+  {
+    "pattern": "^No sites match [“\"](.+)[”\"]\\.$",
+    "replace": "没有与“$1”匹配的网站。"
+  },
+  {
+    "pattern": "^Organization: (.+)$",
+    "replace": "组织：$1"
+  },
+  {
+    "pattern": "^Permanently delete your (.+) conversations, projects, scheduled tasks, connected plugins and settings\\. Data in the desktop app and your Google account are not affected\\.$",
+    "replace": "永久删除您的 $1 对话、项目、定时任务、已连接插件及设置。桌面端应用和您的 Google 账号中的数据不受影响。"
+  },
+  {
+    "pattern": "^This permanently deletes all of your (.+) conversations, projects, scheduled tasks, connected plugins and settings, and stops any running (.+)\\. It can't be undone\\.$",
+    "replace": "这将永久删除您的所有 $1 对话、项目、定时任务、已连接插件及设置，并停止所有正在运行的 $2。此操作无法撤销。"
+  },
+  {
+    "pattern": "^Permission for (.+)$",
+    "replace": "$1 的权限"
+  },
+  {
+    "pattern": "^Project ID: (.+)$",
+    "replace": "项目 ID：$1"
+  },
+  {
+    "pattern": "^Redeemed (.+)! (.+) back to 100%\\.$",
+    "replace": "已兑换 $1！$2 已恢复至 100%。"
+  },
+  {
+    "pattern": "^Relaunch (.+) for (.+)$",
+    "replace": "重启 $1 以使 $2 生效"
+  },
+  {
+    "pattern": "^Saved Gemini API key ending in (.+)$",
+    "replace": "已保存尾号为 $1 的 Gemini API 密钥"
+  },
+  {
+    "pattern": "^Screenshot of (.+) in (.+)$",
+    "replace": "$2 中 $1 的屏幕截图"
+  },
+  {
+    "pattern": "^Stopped (.+) · Always-allowed apps unchanged$",
+    "replace": "已停止 $1 · “始终允许”的应用设置未变更"
+  },
+  {
+    "pattern": "^The (.+) workspace is not running$",
+    "replace": "$1 工作区未在运行"
+  },
+  {
+    "pattern": "^Trust folders in (.+)\\?$",
+    "replace": "信任 $1 中的文件夹吗？"
+  },
+  {
+    "pattern": "^Trusted through (.+)$",
+    "replace": "通过 $1 受信任"
+  },
+  {
+    "pattern": "^Trust (.+)$",
+    "replace": "信任 $1"
+  },
+  {
+    "pattern": "^Untrust (.+)$",
+    "replace": "取消信任 $1"
+  },
+  {
+    "pattern": "^Upload (.+) to Remote$",
+    "replace": "将 $1 上传至远程"
+  },
+  {
+    "pattern": "^Upload all local \\((\\d+)\\)$",
+    "replace": "全部上传本地项（$1）"
+  },
+  {
+    "pattern": "^Use banked reset \\((\\d+) left\\)$",
+    "replace": "使用备用重置（剩余 $1 次）"
+  },
+  {
+    "pattern": "^Verified by (.+)$",
+    "replace": "已由 $1 验证"
+  },
+  {
+    "pattern": "^Your (.+) setting$",
+    "replace": "您的 $1 设置"
+  },
+  {
+    "pattern": "^Your connection expired\\. Enter your (.+) to reconnect\\.$",
+    "replace": "您的连接已过期。请输入您的 $1 以重新连接。"
+  }
+]
