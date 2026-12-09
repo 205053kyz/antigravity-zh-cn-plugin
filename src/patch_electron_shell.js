@@ -27,8 +27,26 @@ function patchFile(buildDistDir, relPath, patchFn) {
 function patchElectronShell(buildDistDir) {
   const patched = [];
 
-  // 1. dist/tray.js
+  // 1. dist/tray.js (supports both v2.39.0+ formatRunningAgentsLabel helper and legacy inline assignment)
   patched.push(patchFile(buildDistDir, 'tray.js', (s, f) => {
+    const v239Target = `function formatRunningAgentsLabel(count) {
+    return ((count > 0 ? \`\${count}\` : 'No') +
+        ' agent' +
+        (count === 1 ? '' : 's') +
+        ' running');
+}`;
+    if (s.includes(v239Target)) {
+      return replaceExact(
+        s,
+        v239Target,
+        `function formatRunningAgentsLabel(count) {
+    return count > 0
+        ? \`\${count} 个 Agent 运行中\`
+        : '当前无运行中的 Agent';
+}`,
+        f
+      );
+    }
     return replaceExact(
       s,
       `            countItem.label =
@@ -664,12 +682,30 @@ const notificationAPI = {
         label: r.status === 'needs_confirmation' ? '拒绝并停止' : '停止',`,
         f
       );
-      s = replaceExact(
-        s,
-        `        { id: exports.TRAY_STOP_ALL_ID, label: 'Stop all agents', click: () => a.stopAll() },`,
-        `        { id: exports.TRAY_STOP_ALL_ID, label: '停止所有 Agent', click: () => a.stopAll() },`,
-        f
-      );
+      const v239StopAll = `        {
+            id: exports.TRAY_STOP_ALL_ID,
+            label: 'Stop all desktop agents',
+            click: () => a.stopAll(),
+        },`;
+      if (s.includes(v239StopAll)) {
+        s = replaceExact(
+          s,
+          v239StopAll,
+          `        {
+            id: exports.TRAY_STOP_ALL_ID,
+            label: '停止所有桌面 Agent',
+            click: () => a.stopAll(),
+        },`,
+          f
+        );
+      } else {
+        s = replaceExact(
+          s,
+          `        { id: exports.TRAY_STOP_ALL_ID, label: 'Stop all agents', click: () => a.stopAll() },`,
+          `        { id: exports.TRAY_STOP_ALL_ID, label: '停止所有 Agent', click: () => a.stopAll() },`,
+          f
+        );
+      }
       return s;
     }));
   }

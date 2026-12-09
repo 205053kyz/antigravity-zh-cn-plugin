@@ -5,7 +5,7 @@ description: 管理 Antigravity 简体中文（zh-CN）界面汉化插件：检�
 
 # Antigravity 简体中文（zh-CN）汉化插件
 
-本插件为 Google Antigravity（Windows，完整适配 v2.38.0）提供专业级简体中文界面本地化，并在 Antigravity 的 **Plugins（插件）** 界面中直接显示与管理。
+本插件为 Google Antigravity（Windows，完整适配 v2.39.0）提供专业级简体中文界面本地化，并在 Antigravity 的 **Plugins（插件）** 界面中直接显示与管理。
 
 ## 文件位置
 

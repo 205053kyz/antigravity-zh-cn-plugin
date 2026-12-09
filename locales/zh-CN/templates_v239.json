@@ -1,0 +1,326 @@
+[
+  {
+    "pattern": "^(\\d+) actions$",
+    "replace": "$1 项操作"
+  },
+  {
+    "pattern": "^(\\d+) bugs$",
+    "replace": "$1 个缺陷"
+  },
+  {
+    "pattern": "^(\\d+) CLs$",
+    "replace": "$1 个 CL"
+  },
+  {
+    "pattern": "^(\\d+) computer steps$",
+    "replace": "$1 个电脑操作步骤"
+  },
+  {
+    "pattern": "^(.+) is now the default account$",
+    "replace": "$1 已设为默认账号"
+  },
+  {
+    "pattern": "^(\\d+) linked items$",
+    "replace": "$1 个关联项"
+  },
+  {
+    "pattern": "^(\\d+) more linked artifacts$",
+    "replace": "还有 $1 个关联产物"
+  },
+  {
+    "pattern": "^Show (\\d+) more linked artifacts$",
+    "replace": "再显示 $1 个关联产物"
+  },
+  {
+    "pattern": "^(\\d+) new agents available$",
+    "replace": "有 $1 个新 Agent 可用"
+  },
+  {
+    "pattern": "^(\\d+) new team agents available$",
+    "replace": "有 $1 个新团队 Agent 可用"
+  },
+  {
+    "pattern": "^Added (\\d+) team agents to sidebar$",
+    "replace": "已将 $1 个团队 Agent 添加到侧边栏"
+  },
+  {
+    "pattern": "^Added (.+) to sidebar$",
+    "replace": "已将 $1 添加到侧边栏"
+  },
+  {
+    "pattern": "^Hidden (\\d+) team agents from sidebar$",
+    "replace": "已从侧边栏隐藏 $1 个团队 Agent"
+  },
+  {
+    "pattern": "^Hidden (.+) from sidebar$",
+    "replace": "已从侧边栏隐藏 $1"
+  },
+  {
+    "pattern": "^Hide (.+) from sidebar$",
+    "replace": "从侧边栏隐藏 $1"
+  },
+  {
+    "pattern": "^Confirm action in (.+)$",
+    "replace": "在 $1 中确认操作"
+  },
+  {
+    "pattern": "^Couldn't make (.+) the default: (.+)$",
+    "replace": "无法将 $1 设为默认：$2"
+  },
+  {
+    "pattern": "^Enter credentials directly in (.+), then reply in chat\\.$",
+    "replace": "请直接在 $1 中输入凭据，然后在对话中回复。"
+  },
+  {
+    "pattern": "^Failed to add server: (.+)$",
+    "replace": "添加服务器失败：$1"
+  },
+  {
+    "pattern": "^Failed to remove (.+): (.+)$",
+    "replace": "移除 $1 失败：$2"
+  },
+  {
+    "pattern": "^Failed to start sign-in to (.+): (.+)$",
+    "replace": "启动 $1 登录失败：$2"
+  },
+  {
+    "pattern": "^Reading recent messages in (.+?)(?:…|\\.\\.\\.)$",
+    "replace": "正在读取 $1 中的近期消息……"
+  },
+  {
+    "pattern": "^Showing latest (\\d+) computer steps$",
+    "replace": "正在显示最近 $1 个电脑操作步骤"
+  },
+  {
+    "pattern": "^Always open (.+) links without asking$",
+    "replace": "始终直接打开 $1 链接而不询问"
+  },
+  {
+    "pattern": "^Yes, allow downloads from (.+) for this run$",
+    "replace": "是，本次运行允许从 $1 下载"
+  },
+  {
+    "pattern": "^Yes, allow downloads from (.+) in this conversation$",
+    "replace": "是，本次对话允许从 $1 下载"
+  },
+  {
+    "pattern": "^Yes, always allow downloads from (.+)$",
+    "replace": "是，始终允许从 $1 下载"
+  },
+  {
+    "pattern": "^Yes, allow (.+) in this conversation$",
+    "replace": "是，本次对话允许 $1"
+  },
+  {
+    "pattern": "^Yes, and always allow '(.+)' in this conversation$",
+    "replace": "是，且本次对话始终允许“$1”"
+  },
+  {
+    "pattern": "^Yes, and always allow '(.+)'$",
+    "replace": "是，并始终允许“$1”"
+  },
+  {
+    "pattern": "^Yes, always allow (.+)$",
+    "replace": "是，始终允许 $1"
+  },
+  {
+    "pattern": "^Yes, save rule for '(.+)' globally$",
+    "replace": "是，将“$1”的规则保存至全局"
+  },
+  {
+    "pattern": "^Yes, save rule for '(.+)' in this conversation$",
+    "replace": "是，将“$1”的规则保存至本次对话"
+  },
+  {
+    "pattern": "^Your 5-hour usage limit has been reached\\. It will refresh on (.+)$",
+    "replace": "已达到您的 5 小时使用上限，将于 $1 刷新。"
+  },
+  {
+    "pattern": "^Your plan's baseline quota will refresh on (.+)$",
+    "replace": "您的方案基础配额将于 $1 刷新。"
+  },
+  {
+    "pattern": "^Your quota for this model resets at (.+)$",
+    "replace": "此模型的配额将于 $1 重置"
+  },
+  {
+    "pattern": "^Your quota for this model resets on (.+)$",
+    "replace": "此模型的配额将于 $1 重置"
+  },
+  {
+    "pattern": "^Your quota for this model will reset on (.+)$",
+    "replace": "此模型的配额将于 $1 重置"
+  },
+  {
+    "pattern": "^Added MCP server \"(.+)\"$",
+    "replace": "已添加 MCP 服务器“$1”"
+  },
+  {
+    "pattern": "^No installation command found for MCP server \"(.+)\"$",
+    "replace": "未找到 MCP 服务器“$1”的安装命令"
+  },
+  {
+    "pattern": "^Error deleting MCP server: (.+)$",
+    "replace": "删除 MCP 服务器出错：$1"
+  },
+  {
+    "pattern": "^Error disconnecting MCP server: (.+)$",
+    "replace": "断开 MCP 服务器连接出错：$1"
+  },
+  {
+    "pattern": "^Error installing MCP server: (.+)$",
+    "replace": "安装 MCP 服务器出错：$1"
+  },
+  {
+    "pattern": "^Error refreshing MCP servers: (.+)$",
+    "replace": "刷新 MCP 服务器出错：$1"
+  },
+  {
+    "pattern": "^Error restarting MCP server: (.+)$",
+    "replace": "重启 MCP 服务器出错：$1"
+  },
+  {
+    "pattern": "^Error signing in to MCP server: (.+)$",
+    "replace": "登录 MCP 服务器出错：$1"
+  },
+  {
+    "pattern": "^Error toggling MCP server: (.+)$",
+    "replace": "切换 MCP 服务器状态出错：$1"
+  },
+  {
+    "pattern": "^Failed to write MCP config: (.+)$",
+    "replace": "写入 MCP 配置失败：$1"
+  },
+  {
+    "pattern": "^Snoozed \"(.+)\"$",
+    "replace": "已暂缓提醒“$1”"
+  },
+  {
+    "pattern": "^Until Tomorrow, (.+)$",
+    "replace": "直到明天 $1"
+  },
+  {
+    "pattern": "^Open thread: (.+)$",
+    "replace": "打开话题：$1"
+  },
+  {
+    "pattern": "^Route here: (.+)$",
+    "replace": "路由至此：$1"
+  },
+  {
+    "pattern": "^Automation backlog \\((\\d+)\\)$",
+    "replace": "自动化任务积压（$1）"
+  },
+  {
+    "pattern": "^Confirmation required: (.+)$",
+    "replace": "需要确认：$1"
+  },
+  {
+    "pattern": "^Could not check open threads: (.+)$",
+    "replace": "无法检查进行中的话题：$1"
+  },
+  {
+    "pattern": "^Could not create thread: (.+)$",
+    "replace": "无法创建话题：$1"
+  },
+  {
+    "pattern": "^Could not send to selected thread: (.+)$",
+    "replace": "无法发送到所选话题：$1"
+  },
+  {
+    "pattern": "^Could not load models: (.+)$",
+    "replace": "无法加载模型：$1"
+  },
+  {
+    "pattern": "^Could not apply the selected permissions: (.+)$",
+    "replace": "无法应用所选权限：$1"
+  },
+  {
+    "pattern": "^Failed to create workspace: (.+)$",
+    "replace": "创建工作区失败：$1"
+  },
+  {
+    "pattern": "^Failed to delete workspace: (.+)$",
+    "replace": "删除工作区失败：$1"
+  },
+  {
+    "pattern": "^Failed to select workspace: (.+)$",
+    "replace": "选择工作区失败：$1"
+  },
+  {
+    "pattern": "^Target preview in (.+)$",
+    "replace": "$1 中的目标预览"
+  },
+  {
+    "pattern": "^Target preview: (.+)$",
+    "replace": "目标预览：$1"
+  },
+  {
+    "pattern": "^Disable Word Wrap \\((.+)\\)$",
+    "replace": "关闭自动换行（$1）"
+  },
+  {
+    "pattern": "^Enable Word Wrap \\((.+)\\)$",
+    "replace": "开启自动换行（$1）"
+  },
+  {
+    "pattern": "^Toggle Word Wrap \\((.+)\\)$",
+    "replace": "切换自动换行（$1）"
+  },
+  {
+    "pattern": "^Mute Antigravity \\((.+)\\)$",
+    "replace": "静音 Antigravity（$1）"
+  },
+  {
+    "pattern": "^Unmute Antigravity \\((.+)\\)$",
+    "replace": "取消静音 Antigravity（$1）"
+  },
+  {
+    "pattern": "^Agent default \\((.+)\\)$",
+    "replace": "Agent 默认设置（$1）"
+  },
+  {
+    "pattern": "^System default \\((.+)\\)$",
+    "replace": "系统默认（$1）"
+  },
+  {
+    "pattern": "^Show in Sidebar \\((\\d+)\\)$",
+    "replace": "在侧边栏中显示（$1）"
+  },
+  {
+    "pattern": "^Account this MCP server uses: (.+)$",
+    "replace": "此 MCP 服务器使用的账号：$1"
+  },
+  {
+    "pattern": "^Skill installed: (.+)$",
+    "replace": "已安装技能：$1"
+  },
+  {
+    "pattern": "^Make default: (.+)$",
+    "replace": "设为默认：$1"
+  },
+  {
+    "pattern": "^Changes take effect after relaunching (.+)\\.$",
+    "replace": "更改将在重新启动 $1 后生效。"
+  },
+  {
+    "pattern": "^Relaunch the app for (.+)$",
+    "replace": "重新启动应用以使 $1 生效"
+  },
+  {
+    "pattern": "^Open Google Chrome on (.+)\\.$",
+    "replace": "在 $1 上打开 Google Chrome。"
+  },
+  {
+    "pattern": "^Checking (.+?)(?:…|\\.\\.\\.)$",
+    "replace": "正在检查 $1……"
+  },
+  {
+    "pattern": "^Analyzing (.+?)(?:…|\\.\\.\\.)$",
+    "replace": "正在分析 $1……"
+  },
+  {
+    "pattern": "^Ranking (.+?)(?:…|\\.\\.\\.)$",
+    "replace": "正在排序 $1……"
+  }
+]
