@@ -358,22 +358,40 @@ try {
     return s;
   }));
 
-  // 9. dist/remote/disconnectedPage.js
+  // 9. dist/remote/disconnectedPage.js (supports both v2.40.0+ BODY_BUTTON_LABELS and legacy BUTTON_LABELS)
   patched.push(patchFile(buildDistDir, 'remote/disconnectedPage.js', (s, f) => {
-    s = replaceExact(
-      s,
-      `const BUTTON_LABELS = {
+    const v240Labels = `const BODY_BUTTON_LABELS = {
     reconnect: 'Reconnect',
     stop: 'Stop Server',
     close: 'Close',
-};`,
-      `const BUTTON_LABELS = {
+};`;
+    if (s.includes(v240Labels)) {
+      s = replaceExact(
+        s,
+        v240Labels,
+        `const BODY_BUTTON_LABELS = {
     reconnect: '重新连接',
     stop: '停止服务器',
     close: '关闭',
 };`,
-      f
-    );
+        f
+      );
+    } else {
+      s = replaceExact(
+        s,
+        `const BUTTON_LABELS = {
+    reconnect: 'Reconnect',
+    stop: 'Stop Server',
+    close: 'Close',
+};`,
+        `const BUTTON_LABELS = {
+    reconnect: '重新连接',
+    stop: '停止服务器',
+    close: '关闭',
+};`,
+        f
+      );
+    }
     s = replaceExact(
       s,
       `    const title = restarting
@@ -517,14 +535,26 @@ try {
       f
     );
     s = replaceExact(s, `                title: 'SSH connection failed',`, `                title: 'SSH 连接失败',`, f);
-    s = replaceExact(
-      s,
-      `                title: 'Could not restart the SSH server',
-                message: \`\${entry.label} still runs Antigravity server \${running}.\`,`,
-      `                title: '无法重启 SSH 服务器',
+    const legacyRestartFailed = `                title: 'Could not restart the SSH server',
+                message: \`\${entry.label} still runs Antigravity server \${running}.\`,`;
+    if (s.includes(legacyRestartFailed)) {
+      s = replaceExact(
+        s,
+        legacyRestartFailed,
+        `                title: '无法重启 SSH 服务器',
                 message: \`\${entry.label} 仍在运行 Antigravity 服务器 \${running}。\`,`,
-      f
-    );
+        f
+      );
+    }
+    const v240ServerTooOld = `throw new types_1.RemoteError('SERVER_TOO_OLD', \`\${entry.label} is still running an older Antigravity server (\${(0, types_1.sanitizeRemoteText)(running.version, 64)}) instead of \${sshSession.expectedVersion}.\`, { explainsItself: true });`;
+    if (s.includes(v240ServerTooOld)) {
+      s = replaceExact(
+        s,
+        v240ServerTooOld,
+        `throw new types_1.RemoteError('SERVER_TOO_OLD', \`\${entry.label} 仍在运行旧版 Antigravity 服务器（\${(0, types_1.sanitizeRemoteText)(running.version, 64)}），而非 \${sshSession.expectedVersion}。\`, { explainsItself: true });`,
+        f
+      );
+    }
     s = replaceExact(
       s,
       `                    buttons: ['Stop Server', 'Cancel'],

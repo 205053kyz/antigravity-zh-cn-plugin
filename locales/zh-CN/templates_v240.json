@@ -1,0 +1,114 @@
+[
+  {
+    "pattern": "^(\\d+) invites$",
+    "replace": "$1 个邀请"
+  },
+  {
+    "pattern": "^(\\d+) project invitations$",
+    "replace": "$1 个项目邀请"
+  },
+  {
+    "pattern": "^(.+), review project invitations$",
+    "replace": "$1，查看项目邀请"
+  },
+  {
+    "pattern": "^Accept invitation to (.+)$",
+    "replace": "接受加入 $1 的邀请"
+  },
+  {
+    "pattern": "^Decline invitation to (.+)$",
+    "replace": "拒绝加入 $1 的邀请"
+  },
+  {
+    "pattern": "^Declined invite to (.+)$",
+    "replace": "已拒绝加入 $1 的邀请"
+  },
+  {
+    "pattern": "^Failed to accept invitation\\.$",
+    "replace": "接受邀请失败。"
+  },
+  {
+    "pattern": "^Failed to decline invitation\\.$",
+    "replace": "拒绝邀请失败。"
+  },
+  {
+    "pattern": "^Failed to (.+) invitation\\.$",
+    "replace": "$1邀请失败。"
+  },
+  {
+    "pattern": "^Joined (.+)$",
+    "replace": "已加入 $1"
+  },
+  {
+    "pattern": "^Invited by @(.+)$",
+    "replace": "由 @$1 邀请"
+  },
+  {
+    "pattern": "^Out of quota · resets in (.+)$",
+    "replace": "配额已用尽 · 将于 $1 后重置"
+  },
+  {
+    "pattern": "^Resets in (.+)$",
+    "replace": "将于 $1 后重置"
+  },
+  {
+    "pattern": "^Back to modes, choose model for (.+)$",
+    "replace": "返回模式选择，为 $1 选择模型"
+  },
+  {
+    "pattern": "^Choose model for (.+)$",
+    "replace": "为 $1 选择模型"
+  },
+  {
+    "pattern": "^Models for (.+)$",
+    "replace": "$1 可用模型"
+  },
+  {
+    "pattern": "^Thinking effort for (.+)$",
+    "replace": "$1 的思考强度"
+  },
+  {
+    "pattern": "^Where the agent runs, current: (.+)$",
+    "replace": "Agent 运行位置，当前：$1"
+  },
+  {
+    "pattern": "^Detached at (.+)$",
+    "replace": "已分离于 $1"
+  },
+  {
+    "pattern": "^Remove context from (.+)$",
+    "replace": "从 $1 移除上下文"
+  },
+  {
+    "pattern": "^Checked out in (.+)$",
+    "replace": "已检出于 $1"
+  },
+  {
+    "pattern": "^Could not open folder: (.+)$",
+    "replace": "无法打开文件夹：$1"
+  },
+  {
+    "pattern": "^Failed to load MCP servers: (.+)$",
+    "replace": "加载 MCP 服务器失败：$1"
+  },
+  {
+    "pattern": "^Move this conversation to \"(.+)\"\\?$",
+    "replace": "将此对话移动到“$1”吗？"
+  },
+  {
+    "pattern": "^Moved queued message to position (\\d+)$",
+    "replace": "已将队列消息移至第 $1 位"
+  },
+  {
+    "pattern": "^Rewind to before (.+)$",
+    "replace": "回退至 $1 之前"
+  },
+  {
+    "pattern": "^Sort and filter conversations \\((.+)\\)$",
+    "replace": "排序与筛选对话（$1）"
+  },
+  {
+    "pattern": "^Can't access \"(.+)\"$",
+    "replace": "无法访问“$1”"
+  }
+]
