@@ -1,10 +1,10 @@
-# Local backups, staging builds, and locally generated ASAR artifacts
 backup/
 build/
 dist_output/
 extracted_asar/
 extracted_ui/
 analysis/
+plugin/zh-cn-localization/locales/zh_cn_bundle.json
 *.asar
 *.orig
 *.log
