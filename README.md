@@ -1,6 +1,6 @@
 # Antigravity 简体中文汉化插件 (zh-CN)
 
-面向 **Google Antigravity** 桌面端（Windows，已完整适配并实测验证 **v2.40.0**）的专业级简体中文（`zh-CN`）界面汉化插件。以标准 Antigravity 插件形式集成至本体，可在 **Plugins（插件）** 页面直接查看、启用与关闭。
+面向 **Google Antigravity** 桌面端（Windows，已完整适配并实测验证 **v2.40.1**）的专业级简体中文（`zh-CN`）界面汉化插件。以标准 Antigravity 插件形式集成至本体，可在 **Plugins（插件）** 页面直接查看、启用与关闭。
 
 ---
 
@@ -17,15 +17,15 @@
   - 遵循专业中文开发者术语表（[GLOSSARY.md](locales/zh-CN/GLOSSARY.md)），保留 `Antigravity`、`Agent`、`MCP`、`SSH`、`WSL`、`Git`、`Worktree`、`Sidecar`、`Token`、品牌名与模型名等必须为英文的专业词汇。
 - **Electron 44 沙箱安全 + 零闪烁渲染**
   - 通过非沙箱主进程桥接同步下发词典，渲染进程采用纯浏览器 JS 微任务批处理与 React 协调安全的就地文本更新，兼顾零闪烁与高稳定性，并针对中文界面优化系统无衬线字体栈。
-- **完整适配 v2.40.0，支持安全备份与无损还原**
-  - 已在 **Antigravity v2.40.0** 上完整适配并实测验证；安装时自动按版本号备份原版 `app.asar` 并执行 SHA-256 校验，随时支持一键还原原版英文界面。
+- **完整适配 v2.40.1，支持安全备份与无损还原**
+  - 已在 **Antigravity v2.40.1** 上完整适配并实测验证；安装时自动按版本号备份原版 `app.asar` 并执行 SHA-256 校验，随时支持一键还原原版英文界面。
 
 ---
 
 ## 系统要求
 
 - Windows 10 / 11
-- 已安装 **Google Antigravity**（当前完整适配 **v2.40.0**）
+- 已安装 **Google Antigravity**（当前完整适配 **v2.40.1**）
 - PowerShell 5.1 或 PowerShell 7（Windows 自带）
 
 ---
