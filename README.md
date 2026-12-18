@@ -1,6 +1,6 @@
 # Antigravity 简体中文汉化插件 (zh-CN)
 
-面向 **Google Antigravity**（Windows，已适配并实测验证 **v2.41.1**）的简体中文界面汉化插件。以标准插件形式集成至本体，可在 **Plugins（插件）** 界面实时开关切换中/英文。
+面向 **Google Antigravity**（Windows，已适配并实测验证 **v2.41.3**）的简体中文界面汉化插件。以标准插件形式集成至本体，可在 **Plugins（插件）** 界面实时开关切换中/英文。
 
 ## 特性
 
