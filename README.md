@@ -1,5 +1,7 @@
 # Antigravity 简体中文汉化插件 (zh-CN)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 面向 **Google Antigravity**（Windows，已适配并实测验证 **v2.42.0**）的简体中文界面汉化插件。以标准插件形式集成至本体，可在 **Plugins（插件）** 界面实时开关切换中/英文。
 
 ## 特性
@@ -42,4 +44,4 @@ powershell -ExecutionPolicy Bypass -File ".\restore_en.ps1" -ForceClose -Relaunc
 
 ## 许可
 
-仅包含原创词典、运行时引擎与构建脚本，不含任何官方二进制文件，遵循 [MIT License](LICENSE) 开源，与 Google 官方无隶属关系。
+仅包含原创词典、运行时引擎与构建脚本，不含任何官方二进制文件，采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（SPDX: `LicenseRef-MITNC-1.0`）发布，与 Google 官方无隶属关系。
